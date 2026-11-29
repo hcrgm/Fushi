@@ -1,0 +1,4418 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-11-29T15:22:19Z",
+ "repo": "hcrgm/Fushi",
+ "develop": {
+  "sha": "7f784b6536e0a100b5598100fddc3323d4da1104",
+  "seq": 33357
+ },
+ "builds": [
+  {
+   "seq": 21637,
+   "version": "3.0.1",
+   "sha": "93f93205242b3c30bfe79066cac9d973b71b65ff",
+   "unknown": false,
+   "publishedAt": "2026-10-27T16:20:21Z",
+   "testflight": false,
+   "baseSeq": 16916,
+   "prs": [
+    2553,
+    2562,
+    2552,
+    2560,
+    2547,
+    2563,
+    2561,
+    2564,
+    2540,
+    2559,
+    2550,
+    2466,
+    2450,
+    2437,
+    2379,
+    2378,
+    2377,
+    2372,
+    2374,
+    2376,
+    2375,
+    2369,
+    2371,
+    2373,
+    2304,
+    2367,
+    2362,
+    2370,
+    2364,
+    2363,
+    2366,
+    2365,
+    2368,
+    2361,
+    2336,
+    2360,
+    2359,
+    2346,
+    2357,
+    2358,
+    2342,
+    2355,
+    2345,
+    2356,
+    2312,
+    2326
+   ],
+   "direct": [
+    {
+     "sha": "cf4fdcb4438bdde5e14a0d8a971a32226d8ecca4",
+     "subject": "chore(bugs): settle BUG numbers after merging #2552"
+    },
+    {
+     "sha": "b40b4fabf0d24b9132604552d9ac2b7fd55a806e",
+     "subject": "fix(video): macOS libmpv keeps the avfoundation AO with DVD / remote disc / audio CD (BUG-3735)"
+    },
+    {
+     "sha": "85b2b259a80cbf72745c9ec63877b31c580cf1f6",
+     "subject": "Merge origin/develop (e39c14982f: #2513 knife, #2469 video remote, #2535 SRS sync v2) into integ/pr2534-fix"
+    },
+    {
+     "sha": "9b4183c823c4ab16cc753d764d28246368e58ff9",
+     "subject": "Merge PR #2534 (music, DVD menus, cross-media links, disc handoff, Impeller) onto develop"
+    },
+    {
+     "sha": "5699dade21fe281233fbca101eaf48d6d4fbd5e3",
+     "subject": "Merge PR #2509 (head refresh)"
+    },
+    {
+     "sha": "b4154493b1f9614b70b8390db289f401fd423c53",
+     "subject": "Merge PR #2538"
+    },
+    {
+     "sha": "fde61896889a4fb7fc21e67872520b09f13e24d0",
+     "subject": "fix: clear guard reds from the 10-25 batch (FushiTooltip, FushiIcons, masked Java comments, saveFile allowlist); emphasis harness counts blue custom-colour ink"
+    },
+    {
+     "sha": "8227301250792fa725f81ab59aa1a941e6d1cd9c",
+     "subject": "docs(bugs): settle BUG-3770/3773 clashes from the 10-25 batch merge (3774-3782); split the shared reader-script comments between 3776 and 3778"
+    },
+    {
+     "sha": "2c235b6129f062e944a2956850ee67b3f59c1794",
+     "subject": "fix(reader): Blink highlight registry hook leaves the VN unrevealed highlight whole so emphasised text stays hidden until revealed"
+    },
+    {
+     "sha": "fa8a8bf4771d24fdec3f9cd21b77c4c54c86a0d6",
+     "subject": "Merge PR #2519"
+    },
+    {
+     "sha": "ddece22ea8b948a87429a9752589fe0a77c0338c",
+     "subject": "Merge PR #2523"
+    },
+    {
+     "sha": "9614e1f6fc7591cef8ede444b03d6d659a0f5575",
+     "subject": "Merge PR #2524"
+    },
+    {
+     "sha": "d47609378400aa7271d3aa81fcfa6b4312c7d726",
+     "subject": "Merge PR #2532"
+    },
+    {
+     "sha": "71c09b49f9b9f53dd0a27b6df69ec0f61e5d6c01",
+     "subject": "Merge PR #2522"
+    },
+    {
+     "sha": "b87a7d5171094521d19c929f9d86baa752cf1a62",
+     "subject": "Merge PR #2518"
+    },
+    {
+     "sha": "f514d4dcc82871af03b6d16a8245d3d34db64c6d",
+     "subject": "Merge PR #2509"
+    },
+    {
+     "sha": "f2ce6842d38419cc9a7571db343c2e532cce3751",
+     "subject": "Merge PR #2526"
+    },
+    {
+     "sha": "a11342032f688dfb60d07653bbfdc78c83dc448d",
+     "subject": "Merge PR #2508"
+    },
+    {
+     "sha": "d2ee5af9440f175409c7edbe1c98789d1af2e819",
+     "subject": "Merge PR #2527"
+    },
+    {
+     "sha": "90ae0850e8e39801f895b0be89c2fd01bf21b15a",
+     "subject": "Merge PR #2528"
+    },
+    {
+     "sha": "f366dcdbf9eeb1c6cdb6480ebd395c5449a1c5fd",
+     "subject": "Merge PR #2517"
+    },
+    {
+     "sha": "c4fc7afe129bd3444c21c886d7c66b9c5560c450",
+     "subject": "Merge PR #2520"
+    },
+    {
+     "sha": "6d53daf0a0fe5a908372874f04614387f5e354a2",
+     "subject": "Merge PR #2521"
+    },
+    {
+     "sha": "c93fc001b1f469580c3241bdf5e63b0cff5f391f",
+     "subject": "Merge PR #2531"
+    },
+    {
+     "sha": "8c8a5342b212cc7cee6300d97ee0f7dd68fbb13a",
+     "subject": "Merge PR #2529"
+    },
+    {
+     "sha": "b001901693de8f964fea4600d1e80edc9e820e6c",
+     "subject": "Merge PR #2530"
+    },
+    {
+     "sha": "7d33661375a786b35d06bce9b086af488685f602",
+     "subject": "Merge PR #2525"
+    },
+    {
+     "sha": "dabd9863ad315ccfed1daa621ed8293fd3c9f6ff",
+     "subject": "Merge PR #2533"
+    },
+    {
+     "sha": "41895c4a06f645c02f4800cf1afb7986a8ddbc44",
+     "subject": "Merge PR #2510"
+    },
+    {
+     "sha": "d0ca1c71ae501ebb3e90f240e622cfe8a0621760",
+     "subject": "Merge PR #2511"
+    },
+    {
+     "sha": "27d06907faad486cbeccfa1df3ee2dd9fee9d726",
+     "subject": "Merge PR #2516"
+    },
+    {
+     "sha": "1ae8f0395c4ff927f3102eb09e401d23aa521a69",
+     "subject": "Merge PR #2512"
+    },
+    {
+     "sha": "7b58fcd239f71b2761b1f55d7f458e4dfa4338c9",
+     "subject": "test(srs): legacy-shape backup fixtures copy only the columns old main-db tables have (srs.db v4 media_refs)"
+    },
+    {
+     "sha": "fbb1e5208a31d448f2a4e7c726dd654bfe3918c8",
+     "subject": "docs(srs): name the projection table by its Drift class outside the SRS store files (ownership guard)"
+    },
+    {
+     "sha": "c4a334745739adb692a26fbcd73736dae16c21e2",
+     "subject": "test(srs): stat projection owner rules, restore/purge interleave, media_refs, overview review facts on srs.db; settle BUG-3770 clash (stats -> BUG-3772)"
+    },
+    {
+     "sha": "a7f6fefe134808f6973bde4c7088fb972cc267f6",
+     "subject": "fix(srs): run Rust direct-read commands via top-level isolate entries (no captured store); port p6 / stats tests to stat_projection"
+    },
+    {
+     "sha": "c48ee3118b3fd54dc11e73443a3e211d547601ea",
+     "subject": "docs(srs): stat projection in srs.db (§7.2), on-demand restore/media reads (§7.3), FFI table"
+    },
+    {
+     "sha": "0bc4448d643ea3cd77456483ce4d681ae8748227",
+     "subject": "perf(srs): point-in-time restore reads only edits + affected logs; media sync reads per-note media_refs (srs.db schema v4)"
+    },
+    {
+     "sha": "6500404fbdf525c20ba11b16915a585348b90745",
+     "subject": "fix(srs): adopt-uid probe reads publish state without opening a second store on the live profile"
+    },
+    {
+     "sha": "f74f6815a98ef199a8d1f2e39873212c3c610f48",
+     "subject": "Merge #2481 (SRS stat projection + overview review time) onto #2496: projection lives in srs.db, computed by Rust per owner group"
+    },
+    {
+     "sha": "277d0d64c07ff959ea4693405e654236c882e2e4",
+     "subject": "Merge remote-tracking branch 'origin/claude/rust-direct-db-connection-d30908' into claude/review-merge-srs-completion-db36af"
+    },
+    {
+     "sha": "d0a64d219da119a687fc974e764bc6df8e9af902",
+     "subject": "Merge remote-tracking branch 'origin/claude/system-time-deviation-6c369f' into claude/review-merge-srs-completion-db36af"
+    },
+    {
+     "sha": "e657021af287afe28ac00af3e8f474dab599864b",
+     "subject": "Merge fix/ci1024-aacs"
+    },
+    {
+     "sha": "0cba880fb3b6a14889d2f909049f2a5d14356557",
+     "subject": "Merge fix/ci1024-segdl"
+    },
+    {
+     "sha": "2ddf47edbab687e4a2b76faaf100335230aac333",
+     "subject": "Merge fix/ci1024-sandbox"
+    },
+    {
+     "sha": "a652f9f4d676a63b0994a2c246156b65d171216f",
+     "subject": "Merge fix/batch1024-navtests"
+    },
+    {
+     "sha": "5483cd739cd8480deac9b8aa04cfb8e86a5386cc",
+     "subject": "docs(app_model): reattach syncServerController doc comment displaced by the batch merge"
+    },
+    {
+     "sha": "0513b04a2c1a8a0229fab3a87727a767f8fc754d",
+     "subject": "Merge fix/ci1024-video"
+    },
+    {
+     "sha": "501026a5f84805922b3fafc2f84ff19937861fab",
+     "subject": "Merge fix/ci1024-srs"
+    },
+    {
+     "sha": "c08cb1fbfb0578f0f83a90d9bf55c742c0a69234",
+     "subject": "Merge fix/ci1024-guards"
+    },
+    {
+     "sha": "e9f811114f439e1850dc6de17817080241230a3c",
+     "subject": "chore(bugs): settle BUG number collisions from the second merge round (3703/3704/3706)"
+    },
+    {
+     "sha": "fa4e54249238bfafa1210757692048842303c046",
+     "subject": "Merge PR #2505"
+    },
+    {
+     "sha": "466be9f861891a79aff3bfe7be15af86812f6b20",
+     "subject": "Merge PR #2504"
+    },
+    {
+     "sha": "a9be3c6b88ebcbdc2a8d5cc27d77c25082d0086c",
+     "subject": "Merge PR #2502"
+    },
+    {
+     "sha": "aeb010c592724a61681e0fc269b5a881db072be5",
+     "subject": "Merge PR #2500"
+    },
+    {
+     "sha": "82c0256e6751483f1e9efbfe9edc4cbb49f660e3",
+     "subject": "Merge PR #2456"
+    },
+    {
+     "sha": "dbad3ccc4565b033c1f12529b16f4f13d7dd050e",
+     "subject": "fix(ui): route batch-merged nav bars and SRS editors through M3E tokens; register reviewed geometry exceptions"
+    },
+    {
+     "sha": "384633361272f3e358a02e8cca23d41143ad9c1f",
+     "subject": "chore(bugs): settle BUG number collisions from the batch merge (3662/3663/3682/3703-3707)"
+    },
+    {
+     "sha": "b22ad48cf479155857b07d099f0c33f734b72aef",
+     "subject": "Merge fix/batch1024-browser"
+    },
+    {
+     "sha": "ee843abb70056a49ea1267b6123fd26861a9bc3a",
+     "subject": "Merge fix/batch1024-reader"
+    },
+    {
+     "sha": "24b5b9da8974cbd41c9da00873b82b1770bf1a5b",
+     "subject": "Merge fix/batch1024-nav"
+    },
+    {
+     "sha": "dfd75fe2dfc20ecded90791649ed3ab983a848d1",
+     "subject": "Merge fix/batch1024-sync"
+    },
+    {
+     "sha": "22f81607c01cae86e0c91dc9e75c5fcd50784506",
+     "subject": "Merge fix/batch1024-vremote"
+    },
+    {
+     "sha": "fc3e6d5e00f63c9cfe2b9f5c07d8c867c5315c16",
+     "subject": "chore(merge): regenerate slang strings and drift database.g after batch merge; note schema v125-v128 in fushi_core CLAUDE.md"
+    },
+    {
+     "sha": "bebcdec3210f2aad3bfd7d5a37eb5df53e8aad34",
+     "subject": "Merge PR #2489"
+    },
+    {
+     "sha": "1cf34536c29b7a2ef6d43d8cbae260eb98db8d0f",
+     "subject": "Merge PR #2487"
+    },
+    {
+     "sha": "215afe08b62c9cd1bbf51a081a8c49c7681911fc",
+     "subject": "Merge PR #2503"
+    },
+    {
+     "sha": "37531d4104c051c64af612cf04c1f350ba6d9dd7",
+     "subject": "Merge PR #2478"
+    },
+    {
+     "sha": "bbb24f492bc37fc86ca748719146630d95d9634d",
+     "subject": "Merge PR #2499"
+    },
+    {
+     "sha": "61b0b39622cc13e9d88b1a07ac17c41bc2d9b8f9",
+     "subject": "Merge PR #2498"
+    },
+    {
+     "sha": "e28f7647a920868eba14cf8077f37bf7dea7f0cf",
+     "subject": "Merge PR #2493"
+    },
+    {
+     "sha": "61a5517b6511eea357896905cc9733053b087ed5",
+     "subject": "Merge PR #2491"
+    },
+    {
+     "sha": "468990e6b03d101bb781822674f4b992d7bf4ebd",
+     "subject": "Merge PR #2486"
+    },
+    {
+     "sha": "fe30eb8595c6161f340009261b9d3c0461364008",
+     "subject": "Merge PR #2500"
+    },
+    {
+     "sha": "b8c3bc2dcd5bc6bfc44929f11a409e2260d6204a",
+     "subject": "Merge PR #2502"
+    },
+    {
+     "sha": "892b8bdc0c8236b13c70ec79d02c59de4c403fdc",
+     "subject": "Merge PR #2501"
+    },
+    {
+     "sha": "4ec777fc080a2b46481206da7d4ab15d2263e63f",
+     "subject": "Merge PR #2497"
+    },
+    {
+     "sha": "12a63283bd531ed9cd07a97624628f0eeddd7ee1",
+     "subject": "Merge PR #2495"
+    },
+    {
+     "sha": "2764bca9f243ac9330053d835f4829ef42fc5630",
+     "subject": "Merge PR #2494"
+    },
+    {
+     "sha": "d2be22b386ff5ef3fcc4cda9b2c7bc7f18cba30a",
+     "subject": "Merge PR #2492"
+    },
+    {
+     "sha": "263a19b3c0b3f06edcff08b6b840ba420b71ae75",
+     "subject": "Merge PR #2490"
+    },
+    {
+     "sha": "0ca35c07e84d52ffeced3d8ab286bd7eb423282c",
+     "subject": "Merge PR #2488"
+    },
+    {
+     "sha": "7b893364588dccc2eb3a9acebfc11d36ba884e61",
+     "subject": "Merge PR #2485"
+    },
+    {
+     "sha": "eeba0f49a4eb55e056f4cccc4b51622d78430afb",
+     "subject": "Merge PR #2483"
+    },
+    {
+     "sha": "4bdab43193db89503b51ddfed83fc5b96b237b14",
+     "subject": "Merge PR #2480"
+    },
+    {
+     "sha": "e3e060fb38edfbf63b6f15168af84bcb9f9c8ba9",
+     "subject": "fix(merge): resolve leftover tts_channel conflict markers from #2468 merge (keep develop's BUG-3669 signature)"
+    },
+    {
+     "sha": "fd53ea25050fd86a7b86d697f06a4abd64c5f9b1",
+     "subject": "Merge PR #2475"
+    },
+    {
+     "sha": "e5332a657f85cda07338c9a908b2f005b2042982",
+     "subject": "Merge PR #2474"
+    },
+    {
+     "sha": "b84355f2fb269e9ec6766d796a2778126a53ee98",
+     "subject": "Merge PR #2473"
+    },
+    {
+     "sha": "8400833cb59600e61b627d74c1df70f4811d8c5f",
+     "subject": "Merge PR #2471"
+    },
+    {
+     "sha": "79abcea8fffb59fb0277ba7d143be2723abe521a",
+     "subject": "Merge PR #2470"
+    },
+    {
+     "sha": "2f0087a42108062ac5cfd2de506653328b4149c5",
+     "subject": "Merge PR #2468"
+    },
+    {
+     "sha": "4c70710c539a504e030bca16274d322a1a5b27e8",
+     "subject": "Merge PR #2467"
+    },
+    {
+     "sha": "ee0d77c847f010df877b225f69e47bf8a76664b3",
+     "subject": "Merge PR #2465"
+    },
+    {
+     "sha": "d12860a45181400b09f31bd67c4b2e0f4b1bb58c",
+     "subject": "Merge PR #2484"
+    },
+    {
+     "sha": "5595b801165718cc79f19a88856c3bbdbba318f9",
+     "subject": "Merge PR #2479"
+    },
+    {
+     "sha": "25d1ab7edd3702ce3434dc23de1afde27fc9e8d3",
+     "subject": "Merge PR #2477"
+    },
+    {
+     "sha": "986a7633290f9a1653c74e9173534b8c7e14702e",
+     "subject": "Merge PR #2472"
+    },
+    {
+     "sha": "d9e396e0e3a3463904dd7024ddb96874cca5f607",
+     "subject": "Merge PR #2464"
+    },
+    {
+     "sha": "1dab0087a311a11d37e9e8eca084aa2446084565",
+     "subject": "Merge PR #2463"
+    },
+    {
+     "sha": "1aaf96a8f6bbd93cdd1035feb1212662f2fdecfc",
+     "subject": "Merge PR #2462"
+    },
+    {
+     "sha": "f9c8a0a0d034033fab46f66caacf4cd3f0dcd8bd",
+     "subject": "Merge PR #2461"
+    },
+    {
+     "sha": "4fe98929453125dd5ba44f36aa6cfe7b6dff13eb",
+     "subject": "Merge PR #2460"
+    },
+    {
+     "sha": "fea573608bd57903dd9707efe2330baaa9bdda2b",
+     "subject": "Merge PR #2459"
+    },
+    {
+     "sha": "45477aa02dbb6739bb0142c0bd7c84a0bf164479",
+     "subject": "Merge PR #2458"
+    },
+    {
+     "sha": "cc4489ed9b2d3e68fc8b1173ea19e7b3ff25f402",
+     "subject": "Merge PR #2476"
+    },
+    {
+     "sha": "9e9c3acc34896aa9c9afa8b217d69c983de855db",
+     "subject": "Merge PR #2457"
+    },
+    {
+     "sha": "17a19d256ea985089ff6447d5a690025e324dfd2",
+     "subject": "Merge PR #2456"
+    },
+    {
+     "sha": "42068cd586a005368d77709fa740cc5f3f1f956e",
+     "subject": "docs(bugs): mark BUG-3661 fixed"
+    },
+    {
+     "sha": "4ce0ea1c946299dae74975a338065610772a552a",
+     "subject": "fix(leaderboard): ignore preview urls drift while workers.dev is off"
+    },
+    {
+     "sha": "4dffd412d5e85822a0ef6fe9e594b818c05c69f5",
+     "subject": "fix(leaderboard): deploy via versions upload and skip triggers deploy when triggers are in sync"
+    },
+    {
+     "sha": "a8e61103df5d3a8ba0861b6a7035c4f728926d32",
+     "subject": "Merge remote-tracking branch 'origin/develop' into claude/team-email-quota-limit-936a17"
+    },
+    {
+     "sha": "2aa1550424d91b81781a6936545e323f8ad4a808",
+     "subject": "chore(leaderboard): raise daily email budget to 280 for Brevo SMTP"
+    },
+    {
+     "sha": "5bb583ebe227b892414a0180e5bd9b5fad6b5974",
+     "subject": "docs(agent): a TestFlight re-upload needs a new release sequence"
+    },
+    {
+     "sha": "8e1e4ba4b15360aa65c3f13e23c250ba03ad70cd",
+     "subject": "fix(update): release sequence outranks base version so an earlier-built higher-base release is never offered"
+    },
+    {
+     "sha": "3f2a0d35517ae94ad0f75856a953639bb71fa1c5",
+     "subject": "ci(release): fetch RWKV weights before package tests"
+    },
+    {
+     "sha": "69a2996d237467b991f87e8ba8173ed09794288c",
+     "subject": "Merge remote-tracking branch 'origin/claude/button-layout-typography-c9de70' into develop"
+    },
+    {
+     "sha": "4af393ab6aee81b63e9043b0a809768360af1c99",
+     "subject": "fix(srs): clip plays on screen right after flipping; re-running the Lapis migration reuses the renamed deck"
+    },
+    {
+     "sha": "3fb5a00bd2712e4110d01e1382d63b145c0aeec3",
+     "subject": "fix(srs): defs page layout follows the template layout key, honours explicitly expanded dictionaries, single resize observer"
+    },
+    {
+     "sha": "201b6f210021fd7e73b3f90e0e7a13f382577dc9",
+     "subject": "fix(onboarding): countdown confirm keeps the Apple alert layout; tutorial-only exits directly; no duplicate permission requests"
+    },
+    {
+     "sha": "6dd2d184eccf6c3fad3a3d8a396eafa103a264a1",
+     "subject": "fix(srs): bottom replay keys usable on the front, fall back to one key when narrow; error on missing first card"
+    },
+    {
+     "sha": "3d4dfb2463f2e661137d5006f27b372942158b79",
+     "subject": "Merge remote-tracking branch 'origin/claude/ios-onboarding-popup-20a2f8' into integ/review-merge-1021"
+    },
+    {
+     "sha": "76117b360cb7e412c0c9a9df589271e4469c3204",
+     "subject": "Merge remote-tracking branch 'origin/claude/button-layout-typography-c9de70' into integ/review-merge-1021"
+    },
+    {
+     "sha": "d5b552acad23bc2a099747b4a12694f2e4ccc470",
+     "subject": "Merge remote-tracking branch 'origin/claude/lapis-migration-fushi-card-rename-f509b3' into integ/review-merge-1021"
+    },
+    {
+     "sha": "767c8f24c640ce99665e9978517ad040c62d1899",
+     "subject": "test(reader): build the BUG-3651 spread premise from a measured line, not assumed glyph advances"
+    },
+    {
+     "sha": "47e60fda95d2858c746b3d2fa68860ac8cc210bf",
+     "subject": "Merge remote-tracking branch 'origin/fix/mine-failure-toast-when-popup-gone' into integ/merge-1021e"
+    },
+    {
+     "sha": "6a9c9b05e43ec2ab33c3a359bf74783799ff9b83",
+     "subject": "Merge remote-tracking branch 'origin/fix/floating-ball-notification-tap-opens-app' into integ/merge-1021d"
+    },
+    {
+     "sha": "56be716f79e554c927fc9cbd3bbc95ce9f3125ba",
+     "subject": "chore(integ): settle #2443 bug numbers and regenerate strings.g.dart"
+    },
+    {
+     "sha": "58d901480fec01544b153de032528e2f42748300",
+     "subject": "Merge remote-tracking branch 'origin/fix/srs-deck-inherit-rwkv-small-only' into integ/merge-1021c"
+    },
+    {
+     "sha": "15db30c816e046c7f12c272b093bd5734c90c3c1",
+     "subject": "chore(integ): settle #2439 bug number; split -Abis in web_core android build"
+    },
+    {
+     "sha": "9f1343b986c6239850922261c341f4636771ac50",
+     "subject": "Merge remote-tracking branch 'origin/fix/dashboard-volume-badge' into integ/merge-1021b"
+    },
+    {
+     "sha": "bfa140478a960b41ddd7bc4001ca40305027915e",
+     "subject": "Merge remote-tracking branch 'origin/fix/installer-ships-native-tests' into integ/merge-1021b"
+    },
+    {
+     "sha": "34200b4d94b7533ffbe7742032f46362c6ebaf52",
+     "subject": "chore(integ): settle BUG-3652 collisions and regenerate strings.g.dart"
+    },
+    {
+     "sha": "889bfc4bc56a7551396267f3cc8bfaebe52088e0",
+     "subject": "Merge remote-tracking branch 'origin/fix/android-notification-icon' into integ/merge-1021b"
+    },
+    {
+     "sha": "2ce68aac0dd44b38e2dd5fe4b770285635af25f9",
+     "subject": "Merge remote-tracking branch 'origin/worktree-remove-rwkv-license-small' into integ/merge-1021b"
+    },
+    {
+     "sha": "c5ed0f49db207a6c9fc43d8051a9602258a35b0a",
+     "subject": "Merge remote-tracking branch 'origin/fix/video-restore-dissolved-grouping' into integ/merge-1021b"
+    },
+    {
+     "sha": "6dc6661f33107c36e51f0e1c8e773e4edd43112e",
+     "subject": "Merge remote-tracking branch 'origin/fix/anki-mine-empty-mapping-popup-inline' into integ/merge-1021b"
+    },
+    {
+     "sha": "24fb68c54dc01731aac691bd5dce09056b2d0774",
+     "subject": "Merge remote-tracking branch 'origin/fix/page-first-fixture-bug3651' into integ/merge-1021b"
+    },
+    {
+     "sha": "3c09802654fdfd8c4427099845215b05914948d3",
+     "subject": "test(srs): pick 'keep cards' in the two-option delete-deck dialog (BUG-3647)"
+    },
+    {
+     "sha": "0c55ecbdc4bcc66362ea4057e1f0c15fb8b8d93a",
+     "subject": "Merge origin/develop into worktree-rwkv-small-model (round 3)"
+    },
+    {
+     "sha": "5851a2b437ef30779f23f4e32d729e051c35486c",
+     "subject": "Merge origin/develop into worktree-rwkv-small-model (round 2)"
+    },
+    {
+     "sha": "c8fd0b2b739146e7eca8d8db61a3d3f93087df9c",
+     "subject": "Merge origin/develop into worktree-rwkv-small-model (with #2427)"
+    },
+    {
+     "sha": "f81738cb3ee0cdf50dd6b80b0dd75427662afa89",
+     "subject": "feat(srs): import option to keep FSRS instead of switching imported decks to RWKV"
+    },
+    {
+     "sha": "db9c77a1b68afdbbff62eb5e2175434768d56e28",
+     "subject": "feat(srs): Anki presets with FSRS parameters import onto RWKV too; the report offers Keep FSRS"
+    },
+    {
+     "sha": "6e5e1030a3b12c9d1dae1d0d0243f859dad5c486",
+     "subject": "feat(srs): Anki import report says which presets keep FSRS and offers switching them to RWKV"
+    },
+    {
+     "sha": "eb59e45aaa2729c60ce9de58c6b11e7edd36d64f",
+     "subject": "fix(srs): RWKV panel uses the design-system progress bar; docs: Instant queueing and the calibration behind it"
+    },
+    {
+     "sha": "7d888bdd50afb9e6c4bc09d2e17a543f698e6483",
+     "subject": "feat(srs): stats, browser and term status stop reading due dates for cards queued by RWKV recall; logs record rwkv"
+    },
+    {
+     "sha": "66230bef962b3c36b003bf23f67c0cae9f7651af",
+     "subject": "feat(srs): RWKV-Instant queueing by current recall, as the default algorithm; model downloads itself"
+    },
+    {
+     "sha": "2e046b54084bfb0f0e560b71498a1f56233baa41",
+     "subject": "chore(rwkv): curve-vs-instant calibration example on real histories"
+    },
+    {
+     "sha": "51c022d432523de1945eaa1a8b5bddb1f0eb0937",
+     "subject": "fix(rwkv): schedule on the answer's forgetting curve (curve head), not the instant head extrapolated over days"
+    },
+    {
+     "sha": "35fd2c1caff873e954851fd25d85dc63cbae2ccc",
+     "subject": "docs(rwkv): final 295-user deployment eval; model hint recommends the small model"
+    },
+    {
+     "sha": "9d94c299c5d019369792b036242f14b300050d3d",
+     "subject": "ci: package tests fetch the pinned RWKV weights before running fushi_rwkv end-to-end tests"
+    },
+    {
+     "sha": "24adcd2a0de04b2b400087560cc77c2e40114764",
+     "subject": "perf(srs): RWKV refresh skips the review-log scan while the store revision is unchanged"
+    },
+    {
+     "sha": "ee694a1eb7084512ea845ecde02e9cbfd8452be1",
+     "subject": "docs(rwkv): small model, int4 stability fix, answer-time scheduling, memory, ABI 2"
+    },
+    {
+     "sha": "e053e24880b21ad7854843a716a43a34d1c81eda",
+     "subject": "feat(srs): RWKV-Instant algorithm — answer-time RWKV intervals, replay service with snapshot cache, model download, deck settings and Anki import/export"
+    },
+    {
+     "sha": "8f3deb3e56cf59ac463bb0a6aa3216a7f24568f8",
+     "subject": "fix(rwkv): least-squares quantization scale stops int4 state blow-up; large model refuses int4"
+    },
+    {
+     "sha": "3679a5c7d613acf231b210c289eeef05f17789aa",
+     "subject": "feat(rwkv): Dart FFI package fushi_rwkv with worker isolate"
+    },
+    {
+     "sha": "e86357a8efa8d5ebf26735ee80215ddfca3b8c89",
+     "subject": "build(rwkv): bundle native/fushi_rwkv as a hard dependency on all five platforms"
+    },
+    {
+     "sha": "3640d1703630b41ed352698141439bf003aa7577",
+     "subject": "feat(rwkv): forecast/next_intervals for answer-time scheduling; slot-backed card/note states; blocked small-model engine"
+    },
+    {
+     "sha": "0e521a712ea6bfa2f0a3a1e7f9327b48ec2efb8d",
+     "subject": "feat(rwkv): small SM40 model runtime with int8/int4 state and model auto-detection (WIP)"
+    },
+    {
+     "sha": "0fa04acda53501b5458e1bf54de297312e0652f7",
+     "subject": "docs(bugs): settle BUG-3571 / BUG-3575 collisions from the 2026-10-20 batch"
+    },
+    {
+     "sha": "919d29e7324eaf0036258f4cbcc39840d30c0e76",
+     "subject": "Merge commit '623235c0a8' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "117592b0558b32daa87b7343d2473b0753ce9ef6",
+     "subject": "Merge commit 'refs/review/2347' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "420678c14c147d2f08fc8d6cecf38b4af7b8e70f",
+     "subject": "Merge commit '0d7b4682d4' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "c243a473f1e0476bf4ca9a5bcd66a1b36710ce4b",
+     "subject": "fix(reader): skip the JP vertical punctuation subset for Traditional Chinese"
+    },
+    {
+     "sha": "b58e4263fbb4b2951e635629f3f666cec6e1603f",
+     "subject": "fix(video,lookup,interconnect): follow-ups on #2384 #2387 #2391"
+    },
+    {
+     "sha": "f7ba0083709406e28333d5a0867fc1e230d9fb94",
+     "subject": "Merge commit 'refs/review/2380' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "3daf8f3226dc9520fb07572616dcdfee6a92dbec",
+     "subject": "Merge commit 'refs/review/2381' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "cce2b8a47182af6ea7c47d893d4f790ca9da1a89",
+     "subject": "Merge commit 'refs/review/2382' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "7cc49ec09e0eccde6d386017e65529c66a6e5470",
+     "subject": "Merge commit 'refs/review/2388' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "d49684ec617b5605f5b655e010e0efea5fefe0a3",
+     "subject": "Merge commit 'refs/review/2390' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "8c1b84e5961334b9b3aff1f227740b5cf52e6db0",
+     "subject": "Merge commit 'refs/review/2393' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "dca2650ec9fd5e74c7101bac31ea17a8bae6e956",
+     "subject": "Merge commit 'refs/review/2383' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "ccffea8d01fad0eb7154824f2c03c8cfcaf1ac87",
+     "subject": "Merge commit 'refs/review/2387' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "1955f4f25c5328f8f2dc6e0f968e99c12f34d035",
+     "subject": "Merge commit 'refs/review/2392' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "f5aa98832299ebb88b537b1cde641328ae9a623a",
+     "subject": "Merge commit 'refs/review/2384' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "97dfa866517c4c1b8d7bb9ca71889735c86c5b7a",
+     "subject": "Merge commit 'refs/review/2389' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "484a8f5b5cc85c8429e9f5d4dedd57a4367a9d33",
+     "subject": "Merge commit 'refs/review/2391' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "18f81deb6f78bc0a45f0461dc2394160d5f57dd7",
+     "subject": "Merge commit 'refs/review/2385' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "9be85417426a542a16b4b6b1f6988b7790627d5c",
+     "subject": "Merge commit 'refs/review/2401' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "adadab7b0740efa4b242a30cbb9b12fadfad19bb",
+     "subject": "Merge commit 'refs/review/2399' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "c01dc79be94166c7df1e55c96d9c2f3d2f621513",
+     "subject": "Merge commit 'refs/review/2394' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "b9438fd1faabde7b24d9849ce1f633e8415b6d90",
+     "subject": "fix(local-services): register Fushi API prefs, semantic icons, safe port rollback"
+    },
+    {
+     "sha": "a5d7b41ea6b203aba7eb0cc7df0be56050d030e9",
+     "subject": "Merge commit 'refs/review/2398' into worktree-integrate-2026-10-20"
+    },
+    {
+     "sha": "804e526397bf78b5737ab49ddfa0e3706c6f67e6",
+     "subject": "fix(ci): repoint dictionary bucket guards and drop bare spinners on develop"
+    },
+    {
+     "sha": "42ae8894bd58b447cbd7baa1523a5bc290645e75",
+     "subject": "Merge fix/download-job-path-relocate: download job paths follow relocate and data-root migration"
+    },
+    {
+     "sha": "db53ed4bf744448c14280d2b714341b75e686fa5",
+     "subject": "test(subtitle): re-freeze SRT/VTT parity digests for the #2313 hard line break"
+    },
+    {
+     "sha": "b2dcfbff865afe21c53d227889fd0c93dd35733d",
+     "subject": "docs(bugs): settle BUG-3522 collision from the progress CAS fix (-> BUG-3537)"
+    },
+    {
+     "sha": "76d23a3a6539885eae80a353ceb4b2a91ed607ff",
+     "subject": "Merge fix/2335-progress-cas: outbound progress landing no longer overwrites a host PUT"
+    },
+    {
+     "sha": "afe41921ae92018cb590c7daae1458ffe8c9907f",
+     "subject": "Merge fix/discovery-followups: post-merge root-cause fixes for the 2026-10-19 batch"
+    },
+    {
+     "sha": "ecce4682d6f73eafc73e1620e1b15f3f99b147f8",
+     "subject": "Merge fix/ui-followups: post-merge root-cause fixes for the 2026-10-19 batch"
+    },
+    {
+     "sha": "49fb3cbf1ee76e2b2e213279d41033ec143474b7",
+     "subject": "docs(bugs): settle BUG-3519/3520 collisions from the 2026-10-19 batch merge (-> BUG-3521..3536)"
+    },
+    {
+     "sha": "3baa68872b6ec0c3e14e6d480334c061b8e1e8b8",
+     "subject": "Merge PR #2316: fix(reader): stop lazy-loading illustrations so chapters don't end early"
+    },
+    {
+     "sha": "7a6565324ea520b755b9ed6f89d7e85e8f2c388b",
+     "subject": "Merge PR #2314: revert(srs): show SRS in formal builds again; fix(floating-ball): closing system ball with auto-restore off hides in-app ball"
+    },
+    {
+     "sha": "f12e167711adf84cebd7af6b5c7e8c0128d999b0",
+     "subject": "Merge PR #2315: fix(lyrics): keep dashes and other symbols at lyric line edges (BUG-3519)"
+    },
+    {
+     "sha": "c38b65c28d3bd441152c111ab0f2ab92e69bd11a",
+     "subject": "Merge PR #2337: fix(detail): phone detail backdrop art no longer upscaled; synopsis one extra line before folding"
+    },
+    {
+     "sha": "f0effdea43fa83ee0c3691710dbc4a8d03e54b0e",
+     "subject": "test(audiobook): re-freeze matcher parity fixtures for BUG-3519"
+    },
+    {
+     "sha": "044bbac7976092c4aac49e41dfde00036b39d3a0",
+     "subject": "Merge PR #2333: fix(audiobook): short-cue exact hit no longer jumps far (BUG-3519)"
+    },
+    {
+     "sha": "b707a113c6edef3147d6fe08787f401a20ea6fba",
+     "subject": "Merge PR #2335: fix(sync): host progress/position writes no longer queue behind the whole sync round (BUG-3519)"
+    },
+    {
+     "sha": "005e6b29dcf01b5f4d5dde4c41f596281f159df3",
+     "subject": "Merge PR #2334: fix(sync): lost-ack interconnect push no longer surfaces as a phantom conflict (BUG-3519)"
+    },
+    {
+     "sha": "eb909cfab9c94490460f305c64991c125f6e72db",
+     "subject": "Merge PR #2338: fix(pdf): tap blank area to hide/show the floating chrome (BUG-3519)"
+    },
+    {
+     "sha": "092327147f795533e40c0b224d7ffd9044b912e7",
+     "subject": "Merge PR #2319: fix(video): reshape Dolby Vision in the Windows texture path, remove the HDR host window"
+    },
+    {
+     "sha": "10f59a5a171b3e905dd84b735465e1d759ef07ef",
+     "subject": "Merge PR #2322:"
+    },
+    {
+     "sha": "1efc97c74e45a2c9d445b8fb8cfe3e05c57017ea",
+     "subject": "Merge PR #2353:"
+    },
+    {
+     "sha": "6cfe6acb1c7f4158131ae5777643dd11a797e90b",
+     "subject": "Merge PR #2341: feat: split primary/secondary subtitle reveal, larger default lookup popup, trackpad scroll inertia"
+    },
+    {
+     "sha": "a006b9adf21c8e5151c4b48c935dadddf8d57b1b",
+     "subject": "Merge PR #2317: fix(video-download): retry missing subtitles after download"
+    },
+    {
+     "sha": "d2e592bbbd6fe67c02df252d16366bd7fd5dcc8e",
+     "subject": "Merge PR #2318:"
+    },
+    {
+     "sha": "99ea271dd507089a6f75fcf0ed70c62c785cada6",
+     "subject": "Merge PR #2324: fix(update): prefer the user's own track when one build ships on several"
+    },
+    {
+     "sha": "fd89b688b0ea6025c62837f8f4ba1810bbd9e05a",
+     "subject": "Merge PR #2328:"
+    },
+    {
+     "sha": "4ea11dca01e280d9b50a63f6659716e27820a667",
+     "subject": "Merge PR #2351: feat(metadata): DLsite metadata source for galgames and book covers"
+    },
+    {
+     "sha": "984fb2b09d5811f31fbef55988778340364639de",
+     "subject": "Merge PR #2354: fix(mihon): sidecar emits Java 8 classes and keeps prefs in the Fushi data root"
+    },
+    {
+     "sha": "f9f98f539c973bc243835c475403800b1be1d8f6",
+     "subject": "Merge PR #2352: build: drop obsolete sqlite3_flutter_libs (duplicate SQLite in bundle)"
+    },
+    {
+     "sha": "83ae4963ded8bc5298afe7415ae5acaa256a79a6",
+     "subject": "Merge PR #2344:"
+    },
+    {
+     "sha": "e4c40f980c4b214463661e96d85fa8bd56bc3d7d",
+     "subject": "fix(audiobook): run the import tail (resegment + energy snap) in a background isolate (HBK-AUDIT-009)"
+    },
+    {
+     "sha": "a7117014133358f7bbd3e536b508fc94e9bc32f1",
+     "subject": "fix(audio): strip enhanced-LRC word tags for the whole file in one FFI call (HBK-AUDIT-008)"
+    },
+    {
+     "sha": "97f6c1a141051831a82142a6a47fc84b2e20fe60",
+     "subject": "fix(audio): fold ASR tokens and TTS pieces in one FFI call per batch (HBK-AUDIT-008)"
+    },
+    {
+     "sha": "85f8d85f6fab5c15da0f6aaab714b0ef9172fd99",
+     "subject": "fix(srs): hash53Batch hashes the whole batch in one FFI call (HBK-AUDIT-008)"
+    },
+    {
+     "sha": "9b17f2eb2a343329168ef393206ada735b45a3e9",
+     "subject": "perf(ankiconnect): normalize all canAddNotes candidates in one dupe-norm FFI call (HBK-AUDIT-008)"
+    },
+    {
+     "sha": "cc2bc1df3b8eb02bf22a3f4acf0fea02f7b9d202",
+     "subject": "test(srs): batch retrievability tests fail instead of skip when the native library is missing (HBK-AUDIT-010)"
+    },
+    {
+     "sha": "8a3aff53a8cfcdf7a08659d8f4a217f276e80a8c",
+     "subject": "fix(srs-native): corpus needs analysis no longer waits for a background match lock (HBK-AUDIT-005)"
+    },
+    {
+     "sha": "4e325a8479dc2143ef2ecfc594ffdfa5fb37ea42",
+     "subject": "fix(compute): own long-lived native memory via Finalizable NativeScratch"
+    },
+    {
+     "sha": "56d27b7fd98c3400b7152e33cc673bd153402e04",
+     "subject": "test(native): make the WOFF2 header-field test fail without the header checks"
+    },
+    {
+     "sha": "b8590b2cca150944e50b2e1f45621e180ecc98c0",
+     "subject": "fix(native): bound WOFF2 decode allocations before trusting the table directory"
+    },
+    {
+     "sha": "a0180aad57cca93e299e7908854e478a1d05d419",
+     "subject": "fix(dictionary): batch tokenize keeps going past embedded NUL (HBK-AUDIT-007)"
+    },
+    {
+     "sha": "89720d8eda1888e226eec1d45a21c4693fd566a9",
+     "subject": "fix(subtitle): defer TS demux session close until in-flight worker reads finish"
+    },
+    {
+     "sha": "e811ede98a8aeb27aded39b91139c0a6f25c7a98",
+     "subject": "test(licenses): check jpeg-encoder through the enumerated asset-license registry"
+    },
+    {
+     "sha": "5f7ea4e149bcbf72f4e686e02ad10341ef31d1e4",
+     "subject": "fix(extension): wire the batch tokenizer with readings after merging #2343"
+    },
+    {
+     "sha": "d69dad25956fd8e64ded8eb139124a6225640c25",
+     "subject": "docs(native): one ABI floor line in fushi_compute README after merging all domains (116)"
+    },
+    {
+     "sha": "c21ce1ff726235a448f83922c3a5128ed72c4414",
+     "subject": "chore(licenses): regenerate native license bundle against the merged Cargo.lock set"
+    },
+    {
+     "sha": "e97ca41c75869e98aa9a4900b47e025a5460a1b3",
+     "subject": "Merge PR #2350: feat(licenses): bundle native Rust and C/C++ dependency licenses into the license page"
+    },
+    {
+     "sha": "0f58eff8ca91861998bbe25da845da3e318b0936",
+     "subject": "Merge PR #2332: feat(native): move AACS and HLS AES decryption into fushi_compute"
+    },
+    {
+     "sha": "f3de3582e5bc53ce587a52d039bd4e7a0dadbefc",
+     "subject": "Merge PR #2348: perf(native): move parse-class Dart compute into fushi_compute (Rust)"
+    },
+    {
+     "sha": "29f5bc0aeaf2e2e6d2ca209f304b701bb26f9a86",
+     "subject": "Merge PR #2330: feat(native): image kernels move to fushi_compute (resize / CHW / mosaic / dHash / subtitle compose / clip PNG→JPEG)"
+    },
+    {
+     "sha": "726b36fa6611123105f376e4fad9ab0bea74ea1e",
+     "subject": "Merge PR #2339: feat(native): move signal processing kernels into fushi_compute"
+    },
+    {
+     "sha": "ac93b2f87f76a66c1f9af90bee0f86e25cf403de",
+     "subject": "Merge PR #2331: perf(font): WOFF2 解码搬进原生 fushi_compute，删除 Dart 实现"
+    },
+    {
+     "sha": "eec8fe429b6aebc48e6cf3d58a6635e98b7a8ba0",
+     "subject": "Merge PR #2323: feat(native): 有声书 cue↔EPUB 匹配算法主体搬进 fushi_compute（Rust）"
+    },
+    {
+     "sha": "26b7b2312a265120da7bdfb69a25955ed63d2b71",
+     "subject": "Merge PR #2327: feat(native): fushi_compute 硬依赖接线 + 哈希域迁到 Rust"
+    },
+    {
+     "sha": "550ed13de8f9100c9f43fea6a543da936ff3fb4c",
+     "subject": "Merge PR #2343: perf(dictionary): batch tokenize in fushidicts"
+    },
+    {
+     "sha": "a8e3c04c7c7c269eecf9dbad6249697212531f9b",
+     "subject": "Merge PR #2321: perf(srs): batch retrievability through fushi_fsrs for the stats page"
+    },
+    {
+     "sha": "3d6bd1f0a7b80aa3a58c829df96460b771d0e0c2",
+     "subject": "Merge PR #2325: perf(transcode): collect segment stdout with BytesBuilder instead of boxing bytes"
+    },
+    {
+     "sha": "8dcd70423162bc4780cc6e80a7449718f8522880",
+     "subject": "Merge PR #2329: fix(native): stop cargo stripping Mach-O dylibs that dyld then rejects"
+    },
+    {
+     "sha": "c265c22df845a7f6eda5204083bf8ba186378b6c",
+     "subject": "Merge PR #2349: test(srs): wait for media IO completion instead of fixed pump rounds in note editor test"
+    },
+    {
+     "sha": "83d357b5a803dea99f98f00e7bd6c588b0d78fee",
+     "subject": "fix(lookup): drop the redundant \"Lookup\" page header on narrow MD3"
+    },
+    {
+     "sha": "78b73142b89060e65f1e361cddd2716a30ed1ef8",
+     "subject": "chore: add Ko-fi sponsorship link [skip ci]"
+    },
+    {
+     "sha": "dbd80e8964a353a0cac3354a77607169eb2f720a",
+     "subject": "Merge branch 'develop' of https://github.com/hajisensai/Fushi into develop"
+    },
+    {
+     "sha": "ac186d0ec6bfb405953764b79db3ccb433ae97cf",
+     "subject": "docs: simplify 3.0 announcement wording"
+    },
+    {
+     "sha": "4ef4f1bcb3d691ef8a0811f92bcc0576cf97cdba",
+     "subject": "docs: prepare 3.0 release notes with latest PR changes"
+    },
+    {
+     "sha": "7955d7da3b1ed4cfe5fe89dd338b6ba8dc71f147",
+     "subject": "chore: restore native GitHub Sponsors display [skip ci]"
+    },
+    {
+     "sha": "2f8c65641a6561e21233cf51e6b75267b02ca601",
+     "subject": "chore: show sponsorship URL as a direct link [skip ci]"
+    },
+    {
+     "sha": "5708ca2df6cb20ecb483084d3fae1d7e0605ee5c",
+     "subject": "fix: remove inherited Ko-fi sponsorship link [skip ci]"
+    },
+    {
+     "sha": "87efbca9f1b2190f376b6b3830e257f4d4935325",
+     "subject": "docs: shorten 2.10.0 release announcement"
+    },
+    {
+     "sha": "9492d68289c849c5efc9daaba3b1d661b0ccb0ab",
+     "subject": "docs: add 2.10.0 release announcement"
+    },
+    {
+     "sha": "bb9459d20300c2f55cf3541b9d2753b8043cc803",
+     "subject": "Merge PR #2287: fix(install): machine-bound, signed install id for usage stats and feedback"
+    },
+    {
+     "sha": "c81deba7267107683ffb543161cb1a2a757d2898",
+     "subject": "Merge PR #2261 (follow-up b7970b46da): test lint fix"
+    }
+   ],
+   "truncated": true,
+   "platforms": {
+    "android": {
+     "state": "none"
+    },
+    "windows": {
+     "state": "ok"
+    },
+    "macos": {
+     "state": "none"
+    },
+    "ios": {
+     "state": "none"
+    }
+   }
+  },
+  {
+   "seq": 18343,
+   "version": "2.10.0",
+   "sha": null,
+   "unknown": true,
+   "publishedAt": "2026-10-07T13:14:14Z",
+   "testflight": false,
+   "baseSeq": null,
+   "prs": [],
+   "direct": [],
+   "truncated": false,
+   "platforms": {
+    "android": {
+     "state": "none"
+    },
+    "windows": {
+     "state": "ok"
+    },
+    "macos": {
+     "state": "ok"
+    },
+    "ios": {
+     "state": "ok"
+    }
+   }
+  },
+  {
+   "seq": 16916,
+   "version": "2.9.1",
+   "sha": "48c2cbda1faa64c5aa714411ffbc6c7f870343d7",
+   "unknown": false,
+   "publishedAt": "2026-10-03T14:21:28Z",
+   "testflight": false,
+   "baseSeq": 16912,
+   "prs": [
+    1878,
+    1879,
+    1876,
+    1877,
+    1875,
+    1874,
+    1867,
+    1865,
+    1869,
+    1873,
+    1872,
+    1871,
+    1870,
+    1868,
+    1856,
+    1866,
+    1862,
+    1857,
+    1858,
+    1864,
+    1863,
+    1861,
+    1015,
+    1013,
+    848,
+    845,
+    846,
+    847,
+    842,
+    840,
+    841,
+    843,
+    844,
+    838,
+    839,
+    836,
+    837,
+    822,
+    830,
+    831,
+    832,
+    834,
+    833,
+    835,
+    819,
+    817,
+    818,
+    816,
+    815,
+    814,
+    812,
+    811,
+    810,
+    809,
+    808,
+    807,
+    794,
+    792,
+    793,
+    795,
+    790,
+    789,
+    791,
+    788,
+    787,
+    786
+   ],
+   "direct": [
+    {
+     "sha": "48c2cbda1faa64c5aa714411ffbc6c7f870343d7",
+     "subject": "fix(galgame): follow KAG backlay+trans page swaps when validating the lookup anchor"
+    },
+    {
+     "sha": "4ab64ff1c20d86145274ce08fc7be6b9d1657c83",
+     "subject": "fix(galgame): publish SGRE exact text only once the line is fully revealed"
+    },
+    {
+     "sha": "c7870b0fca0700db4cf8274b2c988ff9c22d0451",
+     "subject": "docs(bugs): record the BUG-2891 mutation check"
+    },
+    {
+     "sha": "e2c3c21b7efb57da8ad4eb62e6271d26fc3a4f74",
+     "subject": "fix(galgame): report the Japanese locale from the injector's launch, not the request"
+    },
+    {
+     "sha": "b648a60f6727370883a18667e7443e4e6d3d143d",
+     "subject": "fix(galgame): rebind the launch session when its bound window closes"
+    },
+    {
+     "sha": "d848e2a2c8a345d05503f157bd2b65d841939ed3",
+     "subject": "test(itest): count clip covers and encoded engine audio in the galgame driver"
+    },
+    {
+     "sha": "090339b18500d0e7c1473c8c3b322e4944f0aacc",
+     "subject": "fix(runner): keep NOACTIVATE overlays from taking the foreground on touch"
+    },
+    {
+     "sha": "290224f16521f7ebb511b9cf70e20f6c3d3d9b2e",
+     "subject": "fix(galgame): capture KiriKiri2 TCWF voices at TVPCreateStream and drop silent stop-voices"
+    },
+    {
+     "sha": "48960a72f4c7c66790d2a1b715749b35b0a500cc",
+     "subject": "fix(lookup): re-park off-screen lookup windows when the display topology changes"
+    },
+    {
+     "sha": "22df6c629ed8a1e99562f9350fc5bec065b34487",
+     "subject": "fix(galgame): treat reading commas as NVL sentence boundaries"
+    },
+    {
+     "sha": "e94799cd8b97c50d61f2478e3ae95f816f433623",
+     "subject": "test(galgame): pin both sentence-boundary sides and click coverage of NVL segments"
+    },
+    {
+     "sha": "52361ef3438e37ef8785b3fc4897878eb0c17f2c",
+     "subject": "fix(galgame): resolve KiriKiri NVL page clicks to the covering lane sentence"
+    },
+    {
+     "sha": "394dff34da965a3e5dcf31c9c9277390d4a76c72",
+     "subject": "fix(lookup): deliver bridge replies after the card route is invalidated"
+    },
+    {
+     "sha": "7d91b0fe9c4878aa5a1905d4d0773a9115e23db7",
+     "subject": "fix(galgame): recover selected-thread history in the same ordered text pass"
+    },
+    {
+     "sha": "6ef058d347fd818e44d59cc434a5560f4e7bdd53",
+     "subject": "Merge remote-tracking branch 'origin/develop' into worktree-gal-ceshi-lookup"
+    },
+    {
+     "sha": "90f61de147d6c39fe755cfe8fdfacc9f36936b2b",
+     "subject": "test(tools): ancestor-fallback corpus must not name a real build product"
+    },
+    {
+     "sha": "83ec907bd9cf092df9aff5319f34dee78e48ff2d",
+     "subject": "test(galgame): driver prints text event id, voice resource and thread hook code"
+    },
+    {
+     "sha": "06532fa7e3ba1e3243a07368d091d05e61c682a4",
+     "subject": "docs(bugs): BUG-2857 Artemis hover tooltip joined the current line"
+    },
+    {
+     "sha": "10fc1ee5a0b45c3217a90b4453748d91001eb9dd",
+     "subject": "fix(galgame/artemis): keep hover tooltips out of the engine text lane"
+    },
+    {
+     "sha": "06d93dd8b64ff5cd73044a6288f15398e6bd4d34",
+     "subject": "docs(bugs): BUG-2856 Artemis ignores touch-promoted taps (lookup and advance)"
+    },
+    {
+     "sha": "e0f24131f06603e67f00e2cbd91a7b872d89abc7",
+     "subject": "fix(galgame/artemis): pair archive voices with the line they precede"
+    },
+    {
+     "sha": "2c6ec13153305623f228d9cc918f7d032897cff1",
+     "subject": "wip(galgame/artemis): structural sites for Amakano3 build, engine text lane, archive-set voice index"
+    },
+    {
+     "sha": "54c53ff5a7ed01ac3b6ec388c20ae58a5a59ed1e",
+     "subject": "Merge remote-tracking branch 'origin/develop' into worktree-fix-anidb-tmdb-supplement-mismatch"
+    },
+    {
+     "sha": "57cb2600f311f43e85e83a70cdc2b8e8b9251a01",
+     "subject": "Merge origin/develop (BUG-2829 AI wiring) into BUG-2828 branch"
+    },
+    {
+     "sha": "5768e6a2f2d1e20aab38c64f939f41a99179a691",
+     "subject": "Merge origin/develop (Blu-ray playback mining) into BUG-2828 branch"
+    },
+    {
+     "sha": "0bfa43a1cc778d2b94f5f561e054e4e3847090ff",
+     "subject": "fix(anidb): settings status and provider gate share one HTTP identity predicate"
+    },
+    {
+     "sha": "9fed7a03fb2bc19ae6bc1e12da16e39fc30a7807",
+     "subject": "Merge BUG-2623 AniDB HTTP/UDP identity split into BUG-2828 branch"
+    },
+    {
+     "sha": "5dbd784dfc0f830d754c5a6fd86900e4c942dd47",
+     "subject": "test(video-metadata): successful single-work runs do not evict pending reasons"
+    },
+    {
+     "sha": "bb1c80f0b8d0681b32d06ccc54890aed9f843605",
+     "subject": "fix(video-metadata): every unresolved path leaves a pending reason; sequel year gate (BUG-2828)"
+    },
+    {
+     "sha": "6b04fd73eefcac699bab98face6a7794227a8a6f",
+     "subject": "Merge origin/develop into worktree-fix-anidb-tmdb-supplement-mismatch"
+    },
+    {
+     "sha": "1cc54ef4a25177f7a5e34054919f629b671d0241",
+     "subject": "docs(bugs): fill BUG-2828 root cause, fixes and tests"
+    },
+    {
+     "sha": "3b222c24471484e3cb41b13ea7698fce78ced19f",
+     "subject": "feat(video-metadata): record why a work is still unmatched, incl. AI outcome (BUG-2828)"
+    },
+    {
+     "sha": "b7dfc882648a50c2472b167a919ed29e8a12e47e",
+     "subject": "fix(video-metadata): keep TMDB id namespace separate from anime form (BUG-2828)"
+    },
+    {
+     "sha": "ba1d836f86ed3c0b77899d34bdd778ee70df6137",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "57ab24093714fcec57eef9ad076f2b2fba5d7307",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "0899543bf03e6d3b1d04e84e9f283b8ea695b1a1",
+     "subject": "Merge develop into main (#1731), per owner's explicit instruction"
+    },
+    {
+     "sha": "987f47876838403f5cfd63d384016fc748ac94b2",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "dce8c264de270ab795e7a9b87e8e463f86d56143",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "aec19fa8997f29f4bea0cc4b4332bb9a1369e5aa",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "41816f3fd281ca90b9e7ce75b5c5040d08e4d4dd",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "06b6ff1499692e219465ca9613cd47fdca589a43",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "e77fee53f293e712d9e533b9e787b44d7348c592",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "9c1f4165b99f7b20897b4133e5a1eb813276f554",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "d70b81144e005866858273193d0d714582b645fb",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "dd9182d61a22281cbfcc12546f2b68e46b9aad6b",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "6a0df9e5eb23ee3e6c5d7f581fdea12aece2e14b",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "61cd5917678cdaf93d6fb01d07b676ebbc5f37d5",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "bd0595212e0134846308d1bbe4168b5a7201d366",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "aed62b0a74a545b97b17bb3bd1863ba37b736519",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "d96b7f0d8cda458d47b00b97a6d6d6574dc97ee1",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "8e36760333f95114c191134f2bd50921c4c08590",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "f95fc30ef9a555538a6c6eb6c2904a4f4d98dfe7",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "c17360453ed064bb7384adcf92c8e7b855f9116c",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "b23a910102846bd2373957e95833608e4d2a3864",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "3b98222d1376be92575bc4034ca7f4a59ea1d611",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "24817527afcde3500034cd6a0660552a2e3b0b6c",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "b50e314117c5aa1de47b5dd4686beed38283a5e4",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "2374596f239bb69c2f12cfa4e5f993dee8893283",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "838eb80fdad580f6bbd94d3c4f53fe403cebed8f",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "aaf6589b28121949bb920a1df13544f17d72f674",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "a900082b4b431cc9fa9c015a08969d950428f998",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "b7659f2a82f2f571009a4d843251ba6d50ba5d94",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "aa2d46485bea4e44d8ca6045c92fffff7d0653ef",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "ed9b58d036c723dbe5944070b73014dc1ad50a9d",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "8361ff51a7c43c4f55bfaf31bc4f93dd09e47f8e",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "dec3df77d351127a52d02ab82c220fe819d4c2aa",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "15e0a0345c42a86349b75d7e3e534f5f972ef5b7",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "d04f2c33ac76ac473ed23576d302007043918ba8",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "6307bbbe173d598b7c664b4440d358452c3816b8",
+     "subject": "Merge develop into main for v2.7.0 (formal release)"
+    },
+    {
+     "sha": "bddc3773fdce85c375f3e6bde5cd1decc85020b6",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "bfb51eff554d397396d05db92b3912c22268c217",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "eacb18083026028080923dcdf01af3c9f23fc02f",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "1d1627aea1e9c49db074d8fb47dbcda84c743784",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "c16c7726df1e43e06dee4badd08cd16fab9eb753",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "0fccb31c63bc0c4d2017d91916dc5bb04eff1242",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "778857b2fb34409e8568b1aaef73c0396c1d2b89",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "632cf1ba279b5491c9545f131b2eff33250dbcc1",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "c118f6200a5b46d47003975faf1b999f3e118aaf",
+     "subject": "docs: add maintainer contact email"
+    },
+    {
+     "sha": "70054782a636d4531260a8dc0b2d68603efed005",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "9e5a09191caf9b967b4dabd3b6f9fb5ab1654ffb",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "7c017e2755d2badb6514d0cd58430d42c0b67dac",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "53939a8c553eb2700fd39cc5029106a3c26715c1",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "590e473b86f74c76cd5c6bc8cff716c3ca74b941",
+     "subject": "chore(readme): refresh development activity chart [skip ci]"
+    },
+    {
+     "sha": "e1d523fbfe48ee45979fba7298b1a51bd2a4c139",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "1b429613fe847a3924044aef1d482d096815e27e",
+     "subject": "Merge develop into main（同步新图标：兔子 + 薰衣草底）"
+    },
+    {
+     "sha": "662bf4356e5b54bb78ea48887522cc3153f486ad",
+     "subject": "Merge develop into main for 2.2.4"
+    },
+    {
+     "sha": "c79547c348006239784cf79f9f7139330af08467",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "0630d90701373752b90383cc92e878349ff4e5a7",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "9dad9299d55c522e883a32999caf2393ce61a236",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "22f3cc8f4a9fc17c7a4e23cfb635603a6545d616",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "682240a05462db5b50ace38d545ecdd2ec37a4f0",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "aae993c19fbf4e331c9b5e53d68073e846ae89de",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "0e5aa8b1d94747bb20ec9a7a7752b5a80d89ed41",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "d18ca76465a2c6ceed9e3289e477ca15c85bb1f1",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "35c85365667893beb67e1aa8b3f3106d71e1e102",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "dd9c57eedf184d13acf657712d9c7369fc41f4dc",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "ae8d40832b9e2342020f26a1a7760ad16165cfba",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "f15f1f2f22ea242d2b7cd3241a127712bc5744c7",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "dd9a471830d18e7508b98dd2ca46345a3051e62f",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "d066c35fd419b1ac1fefe5d24ee4fd10c2950463",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "e52dfcd67d213899a11668b27721784b9bf3dadc",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "d3a019584a06e05e92a3930e79ae34cbcce8cadb",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "d71ca119f9418c4537988477474d7135dea3b204",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "97cf339f792ebfb1891d8458eb9f6797c91008fb",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "79738d861c1cf47153cc82b197bfe11bc13860aa",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "a0482b5be27581d0e5f4ce0fa9c535571c640526",
+     "subject": "docs(readme): 「下载」写全——番剧/漫画一键下载、自动入库、边下边播"
+    },
+    {
+     "sha": "11ee7b097a7fbc1ce0d1fcee5089c99df5d2e22d",
+     "subject": "docs: 纠正 Linux 平台声明——CI 只构建不发布，不是已出包平台"
+    },
+    {
+     "sha": "db750c5ad78e8d7b8be3c2a53f3538bd86464200",
+     "subject": "docs: 推荐词典包的 Google Drive 链接换成新的 Fushi 版分享 id"
+    },
+    {
+     "sha": "64be423dce8b04e7fc20be65164fa1a42ec800c8",
+     "subject": "fix(rename): 用户可见的导出文件名改 Fushi，并加守卫防回归"
+    },
+    {
+     "sha": "883059e5376b6912b289c83d3b5d51fa349ab2d4",
+     "subject": "docs: 全量改名 Hibiki -> Fushi，并修正过时的平台/引擎事实"
+    },
+    {
+     "sha": "04d7a5726204a02e6733904ef019ae2d8d144144",
+     "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+    },
+    {
+     "sha": "90cb2f1c626c3d3efd2424707e377e6f6dbab808",
+     "subject": "chore(repo): 清掉误入库的 AI 工具产物，并把 REGRESSION_BUGS 忽略规则兜到子目录"
+    },
+    {
+     "sha": "aafe4aaaf43d2a3cbad33162c095817428dedb6d",
+     "subject": "docs(storage): 修正 Linux app-support 搬迁的过期注释（说没改，其实早改了）"
+    },
+    {
+     "sha": "ae212e8ff20261ce48d02fedf1ee4e232bf06334",
+     "subject": "fix(test): 清掉 develop 上的 book_format 守卫红（裸字面量落库 format）"
+    },
+    {
+     "sha": "77221547b143c57701a3037b1e765a5aaedcb46a",
+     "subject": "feat(game): 捕获工作台删除三点菜单，低频入口摊平到工具栏"
+    },
+    {
+     "sha": "f9454195a64c12d89eefafcd83466124da3f901d",
+     "subject": "docs(build): 修 formal 发版命令里的 dispatch 输入键名（name -> release_name）"
+    },
+    {
+     "sha": "edc6dbb183ac4eae541f257b616b37826fe019a4",
+     "subject": "Merge remote-tracking branch 'origin/develop' into fix/bridge-gate-before-release-event-upload"
+    },
+    {
+     "sha": "fc394f81f83dddd6a1b443bc3ee42e47abb94767",
+     "subject": "release(2.0): 桥包硬门前移到手动发布上传之前 + 版本升 2.0.0 + 发版顺序写进 build.md"
+    },
+    {
+     "sha": "a69105860143d1e076a0091fc3ab7e62c71ae6d5",
+     "subject": "feat(manga): iOS/macOS 打开本地漫画 OCR，并修 Apple CoreML EP 静默算空（BUG-1613）"
+    },
+    {
+     "sha": "cc74edabe83c28395ba1639c102bd11dd42ef297",
+     "subject": "fix(test): Windows 真实系统断言在非 Windows 整组跳过，修 develop 上的 CI 红"
+    },
+    {
+     "sha": "4b20abbf99945da3e4bacd0b43fc4e2b571001b7",
+     "subject": "test(lookup): 圆角守卫改用共享 maskCssComments，不再手写注释剥离"
+    },
+    {
+     "sha": "87a27457502c5b5e8817820b44debf11f256d668",
+     "subject": "fix(lookup): 修 app 外查词卡片右上/右下圆角变方角（BUG-1609）"
+    },
+    {
+     "sha": "a30bc1a6e75639e4d479754b7bdc2e726ec08da0",
+     "subject": "Merge remote-tracking branch 'origin/develop' into worktree-formal-apk-token-naming"
+    },
+    {
+     "sha": "8259134e81fa649a95b799acc0b4968b23c10279",
+     "subject": "fix(update): 改由桥包换前缀让出 ABI 命中，撤回上一版对本体资产的记号化"
+    },
+    {
+     "sha": "52ff2b4e908eebd199681aa9e7b6ac78c6c492cb",
+     "subject": "fix(update): formal 通道 APK 用短记号命名，把 ABI 命中让给 2.0 迁移桥包"
+    },
+    {
+     "sha": "f566edf221705642e9b2be324721cbb3549adb5e",
+     "subject": "fix(video): SRT 字幕柔和投影改零偏移，消除真机上的方向性错位（BUG-1603）"
+    },
+    {
+     "sha": "596756cbda3213b4afd36cbd8b8c05c4a40abf9b",
+     "subject": "fix(ci): CI 上给 gen_snapshot 抬栈保留，修 Windows 发布构建固定红（BUG-1589 ①b）"
+    },
+    {
+     "sha": "f58096c25239b25deac5beb121c736af77ec273e",
+     "subject": "fix(ci): 修复恢复自动发布首跑暴露的整批 CI 红（BUG-1596 + 8 条守卫）"
+    },
+    {
+     "sha": "67ddeba9936ff8a2758a7d31d12637870eb3d5a4",
+     "subject": "chore(release): 恢复 push 自动发布（Fushi 自更新通道重新开闸）"
+    },
+    {
+     "sha": "d3611080b531674ca5cdfde4e973bd950cc41440",
+     "subject": "chore(release): Release 标题模板 Hibiki 改 Fushi"
+    },
+    {
+     "sha": "527b6f08533e2bd5d29e322361a7bacc8d75543e",
+     "subject": "fix(test): 清掉 macOS 宿主上全量门的 42 条结构性伪红（BUG-1585/1583）"
+    },
+    {
+     "sha": "829f6457b894bd9b6c487bd9db57953d2df43aea",
+     "subject": "fix(ios): archive 保留全局符号，上架包不再 dlsym 不到 fushidicts FFI（BUG-1584）"
+    },
+    {
+     "sha": "0a6d3d4801afda179dcd908b64d8da079fe96716",
+     "subject": "fix(test): popup 空壳卡守卫改等渲染完成信号，不再睡固定 5ms"
+    },
+    {
+     "sha": "22ae0c9d57848fbcf8fb0f00cf31e2dabe1738e3",
+     "subject": "Merge remote-tracking branch 'origin/fix/pr804-blockers' into worktree-integrate-pr805-806"
+    },
+    {
+     "sha": "124dd901864a81fb6179b42429352ef39a2614c4",
+     "subject": "Merge remote-tracking branch 'origin/fix/srt-audio-path-rebase' into worktree-integrate-pr805-806"
+    },
+    {
+     "sha": "c0d6c414a1199a5394eae386121e72746152c769",
+     "subject": "fix(integration): prompt_queue 测试移植到分槽基线 API（BUG-1571×BUG-1579 合流）"
+    },
+    {
+     "sha": "ae81831a13f933986ba6c8e74dd0c807f52d7002",
+     "subject": "merge: 封面回填拒收清单+失败负缓存（BUG-1564）"
+    },
+    {
+     "sha": "6aed3f6bbd42fcf7da3845b04bb88229cee48560",
+     "subject": "merge: 互联 UI 层 11 项——开关单一真相/下载失败角标/配对面板/outcome 消费/通道枚举同源（BUG-1560~1566）"
+    },
+    {
+     "sha": "ce6630b5640f09efbec435733b625c4a69f00362",
+     "subject": "merge: 配对安全六项——v1 PIN 前置/TTL 审批后起算/指纹先比对/编辑清指纹/列表刷新/restoreAuth（BUG-1555~1559）"
+    },
+    {
+     "sha": "6bb087ffe370eb7199dad59e7ecf31eb57aa2be8",
+     "subject": "merge: 同步弹窗跨通道排队/聚合上行过墓碑/host 生命周期补齐（BUG-1571~1573）"
+    },
+    {
+     "sha": "4d6a6069d1d087c7d301e5fde1abed04a1aed96e",
+     "subject": "merge: 互联健壮性——超时/退避/token上限/watcher/退书排队/远端查词字段（BUG-1567~1570）"
+    },
+    {
+     "sha": "f2adfec4e7268a0b362e39424169198794530ae1",
+     "subject": "merge: 同步状态按通道拆维度（BUG-1576/1578/1579/1580）"
+    },
+    {
+     "sha": "a2c14a385ec99b00dd5135f08ec4f7e4c848a271",
+     "subject": "merge: 互联体检五实锤修复（BUG-1550~1554）"
+    },
+    {
+     "sha": "00dd2dbae3753b5ff4cecf04b56ac231f551ef93",
+     "subject": "fix(integration): 守卫批修正——错误摘要行圆角走 FushiBorderRadius.chip；删除合集详情页过期封面派生登记"
+    },
+    {
+     "sha": "752c947d5c3aa96ce541162e6ee74378819c09eb",
+     "subject": "merge: 合集继续播放按最近播放时刻定位（BUG-1542，schema v85）"
+    },
+    {
+     "sha": "4dc6b4e9b58544cb522e87b682f31742499efa67",
+     "subject": "merge: 刮削降级链/删分集刮削入口/资源搜索相关度排序（BUG-1547/1548）"
+    },
+    {
+     "sha": "5c9a444115b12ec2cc2ad2d88a00802be97fe820",
+     "subject": "merge: 合集分季识别/手动拆分/选集序号跟随解析集数（BUG-1543/1544）"
+    },
+    {
+     "sha": "24396717c4eb7d9142ecd96c9f84b6fe10d2c5bf",
+     "subject": "merge: 设置说明多行/面板宽度/集卡标题两行（BUG-1546）"
+    },
+    {
+     "sha": "d4a69c1dbd7e09c0df569c446813ef4d73bc8292",
+     "subject": "merge: 资源搜索按钮禁用原因可见化（BUG-1539）"
+    },
+    {
+     "sha": "b8010fdf636cc5890a4b77ac15f47782af55f599",
+     "subject": "merge: 下载任务页报错摘要与详情弹窗（BUG-1540）"
+    },
+    {
+     "sha": "2b10ca8caffe4461807eba445c2a7ea0ac19c61e",
+     "subject": "merge: AnkiConnect 制卡 toast 牌组名空修复（BUG-1549）"
+    },
+    {
+     "sha": "6e07ee3a4590cd9ecd170451075105c2d286b0e5",
+     "subject": "merge: 下载域代理默认直连（BUG-1538）"
+    },
+    {
+     "sha": "b6116079722c2189db458aa43136cb2144eeb7f2",
+     "subject": "merge: 蓝牙手柄待机断连重连修复（BUG-1541）"
+    },
+    {
+     "sha": "afdc47df8edd8659c43e910ca8fbadfe5f05c5c4",
+     "subject": "merge: K-ON 起播 hwdec auto 竞态崩溃修复（BUG-1545）"
+    },
+    {
+     "sha": "d12df67a9076ada06f0446ad47ebc768b1e44053",
+     "subject": "fix(settings): 说明文字不再被 ellipsis 压成单行（BUG-1537）"
+    },
+    {
+     "sha": "5da39e15c7dd2fcc3c4ee205b033f90b4e3a862b",
+     "subject": "fix(video): 横滚行不再抢走整页纵滚，改 Shift+滚轮才横滚（BUG-1536）"
+    },
+    {
+     "sha": "cf57745662b96774cf648ebbe9bafbab1cf46fa1",
+     "subject": "fix(ci): 桌面产物镜像回 hibiki 族清单，恢复 Windows/macOS 迁移路径（BUG-1516 ①b）"
+    },
+    {
+     "sha": "a6260278a6fec58977fa38c238c1e9cec9c1869f",
+     "subject": "docs(bugs): BUG-1516 补齐深层根因——拆族按整份清单一刀切，砍掉了桌面端唯一迁移路径"
+    },
+    {
+     "sha": "5da8167aaee9b3ad83eba646fd98eae4e1f70e0d",
+     "subject": "fix(ci): 更新清单不再广告已被 prune 的资产（BUG-1516）"
+    },
+    {
+     "sha": "0a07800d74e31166944c238656dc28ab970e7683",
+     "subject": "merge: 删除 galgame helper 在线发布通道（PR #803）"
+    },
+    {
+     "sha": "6dc712bec1ae39bbe7683cc8f7308fa26c2ed4cb",
+     "subject": "fix(test): 侧栏镜像断言跟上 PR #800 的浮动卡片形态"
+    },
+    {
+     "sha": "94181f11c4d183b069b13bc6fac1ed99792b0d2b",
+     "subject": "fix(windows): 删 HandleMessage 的不可达兜底 return（/WX 下 C4702 判错，develop CI 红）"
+    },
+    {
+     "sha": "b47307d8ee193d46e2c67f2937d0687ae37af900",
+     "subject": "fix(test): 修 PR #800 带进 develop 的两条守卫红（TODO-637 / TODO-835）"
+    },
+    {
+     "sha": "4d9cdbaa6bb0fbf45f35ffa3626d58e9bbe3ca31",
+     "subject": "merge: 拖放失败不再静默消失 + 清掉 4 类既存测试红（PR #802）"
+    },
+    {
+     "sha": "8a19b09a4c9d799f411c9837fc34a2ad9e305b51",
+     "subject": "fix(video): 不采纳 PR #800 的分类条分段选择器重写，退回 develop 的换行 chip 行"
+    },
+    {
+     "sha": "933a29d5ed5ab9222726de428bc16b2d4dc6118a",
+     "subject": "merge: 跟上合并期间前进的 develop（BUG-1510 等 3 个提交）"
+    },
+    {
+     "sha": "c4bcff62bb83493c90a30a913cd04eb0e7d9ab0d",
+     "subject": "fix(bugs,test): PR #798 的撞号改为 1511-1515，删掉三个陈旧基底重复测试"
+    },
+    {
+     "sha": "17ed64e09df0194e56a3e2b04420b2d945f22350",
+     "subject": "merge: 视频发现与订阅下载流水线（PR #798）"
+    },
+    {
+     "sha": "91d9844c1f54337b4d3834c1717c4dbb378687f6",
+     "subject": "fix(bugs): PR #800 的三条 BUG 与 develop 已落地条目撞号，改为 1507/1508/1509"
+    },
+    {
+     "sha": "f7e0ce1bb3d7f6de5cba4f0549680de47847633a",
+     "subject": "merge: 视频快捷设置侧栏打磨 + Jimaku 弹窗自适应 + 旧视频标签迁移（PR #800）"
+    },
+    {
+     "sha": "9c6e25b2103cc48ba13b4269b8398e6c23f9b8fe",
+     "subject": "merge: KiriKiri 游戏内查词——游戏当显示器，Hibiki 当渲染器（PR #801，含 #799 prototype）"
+    },
+    {
+     "sha": "b35d95fa2901626961e1ee69f02104ceec85d186",
+     "subject": "merge: 书名跨端 LWW（schema v84）+ push 方向带显示名（BUG-1502/1503）"
+    },
+    {
+     "sha": "9a452cdc5d9483d4a5469716118b355f34050526",
+     "subject": "merge: 视频横滑 seek 守卫锚点跟上 BUG-1485 新契约（BUG-1506）"
+    },
+    {
+     "sha": "7c0bc15afb922dfe9f825396d57b3e3cd10397ba",
+     "subject": "merge: 出站链路收敛到统一同步装配点 + 本机/内网 DIRECT 闸门 + 登记制守卫（BUG-1498）"
+    },
+    {
+     "sha": "cae35bc3eb02ccf11a1090a835d12ae4a490a948",
+     "subject": "merge: 同步 develop（BUG-1505 迁移导入失败 UX）"
+    },
+    {
+     "sha": "01335a6e8f38bc2021150d2b03959c39638cdacc",
+     "subject": "merge: 词典下载可取消可后台 + 手动/自动更新并发互斥（BUG-1499/1500）"
+    },
+    {
+     "sha": "cf4ef00737596474586b8247af8f3d2e97f50c68",
+     "subject": "merge: 拖放字幕落库全函数化 + 失败可见（BUG-1504）"
+    },
+    {
+     "sha": "e101ed141d8fd63058a956ac19b293dcfafd67f6",
+     "subject": "merge: 清 develop 既存红——P4 制卡守卫过期 + P3 uid 迁移遗留三红（BUG-1494~1497）"
+    },
+    {
+     "sha": "444bcd21a1383299a6942f62c245ded48153f777",
+     "subject": "merge: 词典更新后查词缓存失效 + 词典下载接代理与分阶段进度（BUG-1492/1493）"
+    },
+    {
+     "sha": "4da4914af1f9a8c468fb332e78e8c53d38a60bd5",
+     "subject": "merge: 桌面端非 UTF-8 字幕解码 + 字幕加载失败分类（BUG-1490）"
+    },
+    {
+     "sha": "c7eac0d9530861252b89a24c90fe8f9ed238f815",
+     "subject": "merge: iOS 查词弹窗振假名 WebKit rt 定位根因修复（BUG-1487）"
+    },
+    {
+     "sha": "54ce72a69297e44e957424270fca68eeb5c5ead4",
+     "subject": "merge: Anki 媒体去重批量化（BUG-1491）"
+    },
+    {
+     "sha": "a7da27371bda1bcd217c83d10c21158defe03f1f",
+     "subject": "merge: 书的改名跨端下发（BUG-1488）"
+    },
+    {
+     "sha": "ca66defa2bb631343f216e497af054f375f07afd",
+     "subject": "merge: MediaKind 复合键守卫补冻结迁移字面量登记出口（BUG-1489）"
+    },
+    {
+     "sha": "83d097451d8d304b5d14ef77ad56533218ffc146",
+     "subject": "merge: 移动端拖动 seek 灵敏度与总时长解耦 + 可调档位"
+    },
+    {
+     "sha": "4e192e456cf8c346f50286637f54f47b9e61eb84",
+     "subject": "merge: 波形对轴面板上下视图统一跟随播放头（BUG-1486）"
+    },
+    {
+     "sha": "6216498bb0c44348fa81bc8e6ab50a4bc88ef225",
+     "subject": "merge: 字幕列表跟随时定位到最近字幕（BUG-1484）"
+    },
+    {
+     "sha": "209594a2582d5a84f45ae3b56300cb6b3bc1ee3e",
+     "subject": "Merge remote-tracking branch 'origin/develop' into worktree-merge-pr797-bug1483"
+    },
+    {
+     "sha": "e2bc6cd816dc4c276f084d186d2802372622b926",
+     "subject": "fix(test): 去重 v63 迁移守卫 set 字面量重复元素——#794 带进 develop 的全量 analyze 红"
+    },
+    {
+     "sha": "2b80b3bcb4932fdfd93e7c352a163e7bfafcb026",
+     "subject": "fix(windows): BUG-1483 不可写安装目录下 WebView2 数据目录回退 LOCALAPPDATA + 安装器选目录预检"
+    },
+    {
+     "sha": "812a73654ba9f17db4b1d321f5c60b83615c3460",
+     "subject": "fix(ci): Mihon sidecar 依赖解析去 jogamp.org 单点——SciJava 镜像优先 + 内容过滤"
+    },
+    {
+     "sha": "7044dfa0665fd7ed0a32c5fded0471935da1f6b8",
+     "subject": "fix(video): 修 develop 红——#794 移植漏改三处 import + 新标识按命名纪律改 fushi"
+    },
+    {
+     "sha": "2e29851b8770a97b523fa671a7689165b28a4dbb",
+     "subject": "fix(ci): 发布策略守卫改为校验 rolling tag 不变式，别再钉死字面量 (BUG-1481)"
+    },
+    {
+     "sha": "24659657a76e1c894f16cf5c76b1d2d8ed21d5f3",
+     "subject": "fix(update): 发布通道按产品族分开，老 Hibiki 用户才收得到迁移桥包 (BUG-1481)"
+    },
+    {
+     "sha": "48a5c275da7fedba43effd413ff4c13e47922889",
+     "subject": "Merge remote-tracking branch 'origin/develop' into fix/migration-import-storage-permission"
+    },
+    {
+     "sha": "1db556e3c8ac1f6757838903eef60ad914fadcba",
+     "subject": "docs(bugs): BUG-1481 两产品族共用 debug rolling 通道，hibiki 自更新被结构性阻断"
+    },
+    {
+     "sha": "81790309b1d7483966d532c6d46f5d4e11e71c5c",
+     "subject": "chore(release): bump build 1206 -> 1207（迁移四项修复出包）"
+    },
+    {
+     "sha": "f3030cc98493abd0c81ed51231cda9c3c8d92adb",
+     "subject": "Merge remote-tracking branch 'origin/develop' into fix/migration-import-storage-permission"
+    },
+    {
+     "sha": "91b66d9aa5368cef69a2b6ee30d8b492d0d70326",
+     "subject": "docs(bugs): BUG-1476 标记两侧已修 + 变异实测记录"
+    },
+    {
+     "sha": "09c4ec7a61e9766c56501b77c1eea8300cc38c2a",
+     "subject": "fix(migration): 导入完成、目录已清后 banner 仍问「现在导入？」"
+    },
+    {
+     "sha": "0e5b80dc0e4b4375a417a5c6db11d403803d28d7",
+     "subject": "fix(migration): 迁移接管老包设置——merge 从不消费 settings，迁完全是默认值"
+    },
+    {
+     "sha": "c5577596935c57eceea86f753f0531f3531d9b71",
+     "subject": "fix(migration): 书根名记错致 rebase 静默失效，导入后每本书都找不到文件"
+    },
+    {
+     "sha": "8dac8acc4030f16483bbde4a3c1b5760688ac3c1",
+     "subject": "docs(bugs): BUG-1476 跨包名迁移不搬任何设置（真机取证：preferences 仅 21 行）"
+    },
+    {
+     "sha": "ae78fc8121ebf5e35a50a059837bf1dd75d0d2d1",
+     "subject": "fix(migration): 导入循环裸 setState 致「一批都没导」，且失败原因从不落盘"
+    },
+    {
+     "sha": "1428860821146014f2f5a07f0878cbe97abb034d",
+     "subject": "fix(migration): 权限没了不能让迁移入口一起消失（死锁）"
+    },
+    {
+     "sha": "37858a00406ddc88feec915aa3ea37d23e178f0d",
+     "subject": "fix(dict): 查询侧继续认存量 .hoshidicts_1 标记，否则升级即词典全失效"
+    },
+    {
+     "sha": "8117955c77f2b16aa0926436c3a649dd987bb7e4",
+     "subject": "perf(migration): 首页 banner 不再为一个布尔问题算 11GB 校验和"
+    },
+    {
+     "sha": "ddc27231223cf71a2c6b782eeefc9eac97a4d99e",
+     "subject": "fix(migration): 缺存储权限要请求而非谎报「清单损坏」，校验要报进度"
+    },
+    {
+     "sha": "ab6f45406856f30c44bb45f0736b98503fb379ea",
+     "subject": "fix(windows): 补齐 W9-8 漏改的 runner 侧 namespace，修 develop 上 C2653"
+    },
+    {
+     "sha": "eb10ec0c75d59ae274e0081df05c539c7b47ba7c",
+     "subject": "chore(release): bump 1.3.1+1204 -> 1.4.0+1206（W9 旧代号终清出包）"
+    },
+    {
+     "sha": "3ee3a79dbf24ff3e4a14b7d801a6eb6da381fb54",
+     "subject": "refactor(rename)!: 发布仓改名 hajisensai/Fushi + Android 资产名切 fushi-*"
+    },
+    {
+     "sha": "b1d5f519fc6cef1f3c7347812bde68ec12b1b633",
+     "subject": "fix(rename): 安装器清旧名 native 产物 + 删 DLL 加载回退 + torrent 内层改名 + AV 证据归档"
+    },
+    {
+     "sha": "520cc623c13acd52886f78e856b19407c2dbaeae",
+     "subject": "docs(rename): 台账追加 W9 旧代号残留终清（11 提交 / 终局门 17647 绿 / 保留项逐条定性）"
+    },
+    {
+     "sha": "953a8054e1a2dbc7cd2b1da51408b1db3ceb7ce8",
+     "subject": "fix(rename): W9 收尾——schema 钉值随 v74、补 v74 迁移测试、余下三族残留清零"
+    },
+    {
+     "sha": "50f8a91c5841210ed5dd5b20d1d38f4360176e5f",
+     "subject": "refactor(rename)!: W9-8 galgame hook C++ 命名空间与头文件保护宏 → fushi（双架构构建实测）"
+    },
+    {
+     "sha": "b591400bd99c41931f16933b4a2adc9cae0a6c43",
+     "subject": "test(rename): W9-10 守卫补 4 类 hibiki 禁模式（变异 4/4 实测）+ Mihon 桥接键两侧同改"
+    },
+    {
+     "sha": "d312ce65d09a2d4a778bc06ea2141befccfd3e6e",
+     "subject": "refactor(rename)!: W9-7/W9-9 native 自有 C++ 内层 + 工具链环境变量与陈旧注释"
+    },
+    {
+     "sha": "9e03d639ceeca4255ffe991196ffe1e911be15e6",
+     "subject": "refactor(rename)!: W9-5/W9-6 i18n 键名 + 枚举与其持久化值（Drift v74）"
+    },
+    {
+     "sha": "64086a30abdd40d10aac6d30b574eabf7596c803",
+     "subject": "refactor(rename)!: W9-4 .hibiki* 资产扩展名 → .fushi*（云资产写新读旧 + 临时文件直改）"
+    },
+    {
+     "sha": "9045e7da306ab48a7b74860a52b2aa3c03a8b42e",
+     "subject": "refactor(rename)!: W9-3 --hibiki-* CSS 变量族 → --fushi-*（5 个 / 95 处 / 23 文件）"
+    },
+    {
+     "sha": "4a5d7c6eac9ae5f82790403d27a5913b8b6aa4ff",
+     "subject": "refactor(rename)!: W9-2 __hibiki* JS 全局族 → __fushi*（33 符号 / 474 处 / 三镜像同步）"
+    },
+    {
+     "sha": "356b28747bb1fa8d0a424764d1416217ad4e54b0",
+     "subject": "fix(tool): setup_worktree 探测 track 状态改用 ls-files --（修死在第一个密钥文件）"
+    },
+    {
+     "sha": "487720e02e25b5496c0e7c31e5149d9145b20da5",
+     "subject": "refactor(rename)!: W9-1 hibiki 词首 camel 符号族 → fushi（31 个符号 / 84 文件）"
+    },
+    {
+     "sha": "36645de3fa3a467b4d57b2f2df0b6e2cb66085c2",
+     "subject": "docs(rename): P7 台账收官——W4/W6/W7/W8 勾结 + 终局门 17646 PASSED"
+    },
+    {
+     "sha": "bd942775888f1b480f26e519f2901d86e6068919",
+     "subject": "test(anki): W7 牵动——AnkiMobile addnote URL tags 钉值随新卡默认 tag 更新"
+    },
+    {
+     "sha": "7431e88b66049ef7e2a06dfd5e9d9a6cc57308fe",
+     "subject": "fix(test): W8 收尾——node 采集脚本旧路径 reader_hibiki→reader_fushi + 镜像清单三方对齐排除 README"
+    },
+    {
+     "sha": "72977bd713678c37bc50e731239f49e588d40b37",
+     "subject": "docs(rename): W8 test/js 注释残留路径补改"
+    },
+    {
+     "sha": "ac7e538afca38256a37859e0fbc23ea7f289c174",
+     "subject": "refactor(rename)!: W8 根 test/js JS 行为测试解析路径 hibiki/→fushi/"
+    },
+    {
+     "sha": "2868cd5988444b17d805b822cba5a726d406c2c7",
+     "subject": "style: dart format W8 触及文件（前序 FushiDatabase 符号改名遗留的行长欠格式 17 处，无语义改动）"
+    },
+    {
+     "sha": "96dad61122b8b91564d958fdce550ae81b78ec1e",
+     "subject": "test(rename): W8 守卫新增 hibiki/<app 子目录> 路径形态禁模式（正/反斜杠、子目录白名单锚定、仓库根负向后顾放行；变异实测红绿）"
+    },
+    {
+     "sha": "4986b72f1540eaed704a332aff148617757f1fac",
+     "subject": "refactor(rename)!: W8 补反斜杠形态 hibiki\\→fushi\\（ffmpeg 守卫对 workflow 的 Release 路径断言 + 3 个 itest 跑法注释）"
+    },
+    {
+     "sha": "88140b71e539f3743ce6d9f8e75762f1cf4e2c6f",
+     "subject": "docs(rename): W8 活文档路径 hibiki/→fushi/（CLAUDE.md 仓库地图、docs/agent 全套、README×2、17 语言 readme/user-guide 目录树；顺修 W4 已改名符号的陈旧引用 manga_fushi_page/fushi-import/ReaderFushi/::fushi::/fushi.iss）"
+    },
+    {
+     "sha": "9f76d3c6395173da8880c8586520719a6417ef11",
+     "subject": "refactor(rename)!: W8 fushi/ 应用本体内 hibiki/ 路径→fushi/（lib/test/integration_test 注释与功能字面量、密钥 stub 指引 blob 直改、扩展镜像 css 三向字节对齐、gal_ipc/tests_for_changes 守卫段链）"
+    },
+    {
+     "sha": "f048dfd290462ee1225e717bfce643af077dc92c",
+     "subject": "refactor(rename)!: W8 packages/ 注释与测试内 hibiki/ 路径→fushi/（含 ankidroid 权限测试的 java 目录探测路径）"
+    }
+   ],
+   "truncated": true,
+   "platforms": {
+    "android": {
+     "state": "none"
+    },
+    "windows": {
+     "state": "ok"
+    },
+    "macos": {
+     "state": "ok"
+    },
+    "ios": {
+     "state": "ok"
+    }
+   }
+  }
+ ],
+ "pending": {
+  "headSha": "7f784b6536e0a100b5598100fddc3323d4da1104",
+  "headSeq": 33357,
+  "prs": [
+   4612,
+   4610,
+   4602,
+   4534
+  ],
+  "direct": [
+   {
+    "sha": "7f784b6536e0a100b5598100fddc3323d4da1104",
+    "subject": "Merge remote-tracking branch 'origin/develop' into integration/arch-merge-7"
+   },
+   {
+    "sha": "84eef3b4045be2bea7f5939f864aac7adac1be2d",
+    "subject": "Merge remote-tracking branch 'origin/tool/prepush-coverage' into integration/arch-merge-7"
+   },
+   {
+    "sha": "96a68d5783c65fded520f0d9b8616c617129218c",
+    "subject": "Merge remote-tracking branch 'origin/develop' into integration/arch-merge-6"
+   },
+   {
+    "sha": "c0ab6ddd2ad83097843f9717591a49301ae8bf6b",
+    "subject": "Merge remote-tracking branch 'origin/arch/ai-ask-outcome-wire' into integration/arch-merge-6"
+   },
+   {
+    "sha": "01b256937e129c3692fd5bea89cdd2c57d895c15",
+    "subject": "chore(readme): refresh development activity chart [skip ci]"
+   },
+   {
+    "sha": "859f87622322fb09afd8065e1683cfc12f6fdb08",
+    "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+   },
+   {
+    "sha": "3869996bd39c171cc7cccb739aabe70298b997c7",
+    "subject": "style(fsrs): rustfmt browse.rs（#4648 合入后 develop 的 Rust format 红）"
+   },
+   {
+    "sha": "f15011508d0128b53b72d9374ac1a51fb76fa5fd",
+    "subject": "chore(bugs): settle BUG number collisions on d02b183df"
+   },
+   {
+    "sha": "d02b183df0c33f7a15eb65539d7b20eccd3c92a6",
+    "subject": "Merge remote-tracking branch 'origin/arch/op-task-identity' into integration/arch-merge-4"
+   },
+   {
+    "sha": "5d52590ecdb2d9239ea2ce25874215f9b28ca640",
+    "subject": "Merge remote-tracking branch 'origin/arch/fushidicts-host-test-lib' into integration/arch-merge-4"
+   },
+   {
+    "sha": "f7dc2f16668644648038e732e5efcb7af2c3f4b0",
+    "subject": "fix(merge): admin_tasks_test 不再传已删掉的 p2pAvailable（#4648 与 develop 的交叉红）"
+   },
+   {
+    "sha": "0120ed38aa95de6c828c10689d6277c91149706f",
+    "subject": "Merge remote-tracking branch 'origin/tool/dist-prepare-stall' into integration/arch-merge-4"
+   },
+   {
+    "sha": "3da7738c17597bf3d2909c640e7a95ddf5315f53",
+    "subject": "Merge remote-tracking branch 'origin/arch/ai-stop-during-prepare' into integration/arch-merge-4"
+   },
+   {
+    "sha": "6dee0328bea58d68a5346a6dfd508fff5b693587",
+    "subject": "Merge remote-tracking branch 'origin/arch/native-no-fallback' into integration/arch-merge-4"
+   },
+   {
+    "sha": "0e2335455be6b2ccb6deae2b2f4c4b070bc46e9c",
+    "subject": "Merge remote-tracking branch 'origin/develop' into integration/arch-merge-3"
+   },
+   {
+    "sha": "b5d1f7b9bf01010f7410d83c80a3a86120c77597",
+    "subject": "fix(merge): 第三批集成的交叉红——续传目录取根经 whileOpen、纯 Dart 测试换 package:test、测试跟上已删的 designSystem 参数、lint 账本按已迁走的旧写法调低"
+   },
+   {
+    "sha": "51dad0e58847e3edfea2a8effc7d36cc1116e73e",
+    "subject": "Merge remote-tracking branch 'origin/arch/analyzer-lints' into integration/arch-merge-3"
+   },
+   {
+    "sha": "3cf2a039e63d854328768d09ff162ba5ceff3adb",
+    "subject": "Merge remote-tracking branch 'origin/arch/ai-send-outcome-consumers' into integration/arch-merge-3"
+   },
+   {
+    "sha": "22d79f29d79c1a1b2379038a02a599c35c823a59",
+    "subject": "Merge remote-tracking branch 'origin/arch/storage-support-areas' into integration/arch-merge-3"
+   },
+   {
+    "sha": "712f02b75da4d387fbf31af3acb95acc7ec5acea",
+    "subject": "Merge remote-tracking branch 'origin/arch/scrape-notfound-vs-unconfigured' into integration/arch-merge-3"
+   },
+   {
+    "sha": "36b81e7e98550e4f7d1782e013ba4f37dd8a9b08",
+    "subject": "docs(agent): repo-map 的服务端任务终态一句跟上 admin_task_outcomes 的按结果判"
+   },
+   {
+    "sha": "3991cf78672da063d6cc44071f43da28aab63c51",
+    "subject": "Merge remote-tracking branch 'origin/arch/ctl-eager-validation' into integration/arch-merge-2"
+   },
+   {
+    "sha": "04c4d8f28bde01b355fb2a5b4aa11596eb26b70b",
+    "subject": "Merge remote-tracking branch 'origin/arch/task-rewatch-on-resume' into integration/arch-merge-2"
+   },
+   {
+    "sha": "766805610bec324d7826b5b430c9bf1d17d8a120",
+    "subject": "Merge remote-tracking branch 'origin/arch/native-hard-deps' into integration/arch-merge-2"
+   },
+   {
+    "sha": "6988ba4c4237b06c664c909759c96da28089804f",
+    "subject": "Merge remote-tracking branch 'origin/develop' into integration/arch-merge-2"
+   },
+   {
+    "sha": "aa17d072432f692840bb0c92293f874a20fbb369",
+    "subject": "Merge remote-tracking branch 'origin/fix/interconnect-netmount-sync-io-linux' into integration/arch-merge-2"
+   },
+   {
+    "sha": "7db91db969318b923a0704d2db0d7652f5cd3b2b",
+    "subject": "Merge remote-tracking branch 'origin/fix/atomic-write-lock-contention' into integration/arch-merge-2"
+   },
+   {
+    "sha": "1b915df63c6c54daa848f727e608476f52166e8c",
+    "subject": "Merge remote-tracking branch 'origin/arch/interconnect-gates' into integration/arch-merge-2"
+   },
+   {
+    "sha": "5b3da3df4f9e9c75dec9916b8d7690cdfd32ca30",
+    "subject": "Merge remote-tracking branch 'origin/arch/database-session' into integration/arch-merge-2"
+   },
+   {
+    "sha": "ca591b3d32603175973b1596f65bc40ce6d277cc",
+    "subject": "Merge remote-tracking branch 'origin/develop' into integration/arch-merge-2"
+   },
+   {
+    "sha": "9d348dddb0880ff8aabc06c143bc8644b6e5591e",
+    "subject": "Merge remote-tracking branch 'origin/arch/pref-credential-shape' into integration/arch-merge-2"
+   },
+   {
+    "sha": "63b95f35857f8f3c9ca1f14a9f6b3f8743b828a9",
+    "subject": "Merge remote-tracking branch 'origin/arch/remove-hidden-design-systems' into integration/arch-merge-2"
+   },
+   {
+    "sha": "9a147529a19e008eab076dbd4a9041b118dadd93",
+    "subject": "test(guards): 词法掩码拆成纯 Dart 的 source_mask，存储守卫不再手写注释剥离"
+   },
+   {
+    "sha": "4d26cd12f8532d321a8b30b083be1d5d7e35b86e",
+    "subject": "Merge remote-tracking branch 'origin/arch/native-crate-registry' into integration/arch-merge-1"
+   },
+   {
+    "sha": "ba6202930aa70823758f7945ed07b52f3997be7d",
+    "subject": "Merge remote-tracking branch 'origin/arch/storage-area-registry' into integration/arch-merge-1"
+   },
+   {
+    "sha": "107fef29f290c3f874137a076177d30e60c065f2",
+    "subject": "Merge remote-tracking branch 'origin/fix/backup-merge-reader-positions-poison-stamp' into integration/arch-merge-1"
+   },
+   {
+    "sha": "8b9463870ca82d0d549845df11062bd9d2a762ad",
+    "subject": "Merge remote-tracking branch 'origin/fix/texthooker-fold-lines-profile-switch' into integration/arch-merge-1"
+   },
+   {
+    "sha": "206e253dc76eb29d64725c00cb018c23eaab0046",
+    "subject": "Merge remote-tracking branch 'origin/arch/op-spec' into integration/arch-merge-1"
+   },
+   {
+    "sha": "b223787baf2b4fdf7733361cd02539f4f692c549",
+    "subject": "Merge remote-tracking branch 'origin/fix/drift-dev-version-pin-mismatch' into integration/arch-merge-1"
+   },
+   {
+    "sha": "f855b8a05fdf9243171a9aa8cb971bd25987001a",
+    "subject": "Merge remote-tracking branch 'origin/arch/pref-key-registry' into integration/arch-merge-1"
+   },
+   {
+    "sha": "c7b97083a6986665dff54886e9e6f3a143b57c06",
+    "subject": "Merge remote-tracking branch 'origin/arch/interconnect-route-table' into integration/arch-merge-1"
+   },
+   {
+    "sha": "132d973c0c9adb7ea8add499db6be0bc1f977a42",
+    "subject": "Merge remote-tracking branch 'origin/fix/sync-dimension-swallows-cancel-and-auth' into integration/arch-merge-1"
+   },
+   {
+    "sha": "85490f04243a6c1d8cea0bd5a8331b9a32f6f9e3",
+    "subject": "Merge remote-tracking branch 'origin/fix/music-scrape-http-cache-bypassed' into integration/arch-merge-1"
+   },
+   {
+    "sha": "227b4db6c0654d7c43891cb95033108f0622c80e",
+    "subject": "Merge remote-tracking branch 'origin/fix/audiobook-delay-write-not-atomic' into integration/arch-merge-1"
+   },
+   {
+    "sha": "82424e6ff3e76b231d6b5e6fa74e03ec9de4536f",
+    "subject": "Merge remote-tracking branch 'origin/fix/storage-page-deletes-manual-covers' into integration/arch-merge-1"
+   },
+   {
+    "sha": "a166cd9af8d41fe61407c43b60ea55713e2b08b7",
+    "subject": "chore(readme): refresh development activity chart [skip ci]"
+   },
+   {
+    "sha": "3402e7d86f522b17e3f162a59806c0151c39d56a",
+    "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+   },
+   {
+    "sha": "efce8c85a9068b88a8184b9abc8ad457a7f9618b",
+    "subject": "chore(bugs): settle BUG number collisions on 09ad1eb30"
+   },
+   {
+    "sha": "09ad1eb307ef4ba5e3a562d74340a0f99807b7be",
+    "subject": "test(interconnect): BUG-5606 测试守规：纯 Dart 测试改用 package:test，host 路由同步 IO 守卫改用 maskComments（合并后守卫批两红）"
+   },
+   {
+    "sha": "88232088f48dc59729ec2f7647dd0ed426b7a7d1",
+    "subject": "feat(interconnect): client 清单 GET 带 If-None-Match，304 复用已解析结果（BUG-5606 审查第 8 条）"
+   },
+   {
+    "sha": "41219c1827abe5724834d6218fd657c9fb33f15a",
+    "subject": "Merge PR #4597"
+   },
+   {
+    "sha": "95af714ed61ec50b9fecee3f8f0ea10e7c0c0b40",
+    "subject": "Merge PR #4596"
+   },
+   {
+    "sha": "7a0716a29ec98942d86f83a4172ddf7229edf511",
+    "subject": "Merge PR #4595"
+   },
+   {
+    "sha": "ef013894e41697f171b98522795f54d3dc68078a",
+    "subject": "test(torrent): BUG-5165 DHT 汇总用例补 2 分钟用例超时，60 s 轮询上限不再被默认 30 s 先判死（BUG-5607）"
+   },
+   {
+    "sha": "3706622ff1a5a20e8784fbbb7c053902e785a27d",
+    "subject": "Merge PR #4588"
+   },
+   {
+    "sha": "6a1f474a5885a689583b7b4aa5e4388638886aa9",
+    "subject": "Merge PR #4575"
+   },
+   {
+    "sha": "7e2741a1d3ec309276db58b182275c121793afbb",
+    "subject": "Merge PR #4569"
+   },
+   {
+    "sha": "df2d0c877931f76a31bfd8124c50248391d58cf5",
+    "subject": "chore(bugs): settle BUG number collisions on 7eb13d8b4"
+   },
+   {
+    "sha": "7eb13d8b484a73a3f45b5a0698539100d54e8790",
+    "subject": "docs(bugs): 登记批量合并审查中发现的三条遗留（BUG-5597 TTS/SRS 模块整块在最大 import 环里；BUG-5598 Apple 浮层原生材质默认色判据与默认面板色不一致；BUG-5599 捐赠页 await 后才读 ref）"
+   },
+   {
+    "sha": "f0e263587d596a27e1e1729a497e294c52ce38d6",
+    "subject": "fix(merge): 批量合并集成修复——itest 补 videoSpecsProvider 新位置的 import；「添加声音」流程折回朗读声音页，不再给 lib/ 最大 import 环多加节点（618→617）"
+   },
+   {
+    "sha": "7f57b7b41686a875bbb6bac9b2195ac6f7c0c2b6",
+    "subject": "Merge PR #4581"
+   },
+   {
+    "sha": "37c1a788d88dc39084fa6e566be8c1b3315d39ae",
+    "subject": "Merge PR #4578"
+   },
+   {
+    "sha": "d111577d8ea7a32a8bb2b2abe01ab87513ae2771",
+    "subject": "Merge PR #4579"
+   },
+   {
+    "sha": "4608f79c16fb59dde3348e9d9e4244bca37c3f3f",
+    "subject": "Merge PR #4577"
+   },
+   {
+    "sha": "0e6f40b4e3c5a49be1b83bc365edf5e62286600f",
+    "subject": "Merge PR #4580"
+   },
+   {
+    "sha": "61eff6b796e9b00500821f418524ab9bd0a9b2f9",
+    "subject": "chore(bugs): settle BUG number collisions on a57a3c69e"
+   },
+   {
+    "sha": "a57a3c69e5b37f17beaff4b701795d1ec6dca6a0",
+    "subject": "Merge PR #4548"
+   },
+   {
+    "sha": "11c1c57e23a0679d500f28c28cac9bdf0e935858",
+    "subject": "Merge PR #4558"
+   },
+   {
+    "sha": "e715c12fc74d9ab3a0100669e3d42322052553b6",
+    "subject": "Merge PR #4568"
+   },
+   {
+    "sha": "0e0254b8bdcc64bf7e4a9a8db5eac9208426ef42",
+    "subject": "Merge PR #4570"
+   },
+   {
+    "sha": "b26e97dbdc44940726fb61b5fd83aff3dea9cf94",
+    "subject": "Merge PR #4573"
+   },
+   {
+    "sha": "a1bc55f6701b1587a181cc8e787b0d88b2895871",
+    "subject": "Merge PR #4574"
+   },
+   {
+    "sha": "26f0ffc2eca2c03cfae75ef7eea2b73b1f916ae9",
+    "subject": "Merge PR #4576"
+   },
+   {
+    "sha": "69599bd28f61860c153bafec3ced79b1115ef4fb",
+    "subject": "Merge PR #4567"
+   },
+   {
+    "sha": "9f21d9ed7e5262914064f95fd0a5987bfb1fb58f",
+    "subject": "Merge PR #4553"
+   },
+   {
+    "sha": "e18ab28f1c8f14c862179a70f05d25deb6deef68",
+    "subject": "Merge PR #4571"
+   },
+   {
+    "sha": "cc0d474cdfd5365b7d8351e5f6f6cf6277b7ac2a",
+    "subject": "chore(bugs): settle BUG number collisions on 6c77f8c16"
+   },
+   {
+    "sha": "6c77f8c16234047fabf0dba2b71fa2aaacaa95e3",
+    "subject": "style: dart format 与 BUGS 索引（批量合并）"
+   },
+   {
+    "sha": "cff526e4bcb658956ed53a37889a32dd858819fe",
+    "subject": "chore(bugs): reindex（BUG-5542 去重行、收录 5584 等）"
+   },
+   {
+    "sha": "a9fb42da2431d3e49e74ef20cae91fc7587ab0b9",
+    "subject": "fix(feedback-link): push 事件只带 20 个提交时经 compare API 取全，批量合并不再漏标反馈（BUG-5584）"
+   },
+   {
+    "sha": "19edcb79535eac08f4a4dd15f6150568cfc7b055",
+    "subject": "test(srs): 补 edit_of_object 与 parse_edit 逐字段对拍（#4565 注释引用的测试原本不存在）"
+   },
+   {
+    "sha": "2f77a9791e942b7d911fdf4570e39259bfb45015",
+    "subject": "fix(detail): 横屏手机详情页背景带给首屏标题与主按钮让位（BUG-5550）"
+   },
+   {
+    "sha": "9fa2425facd34a51cabb14098346444780c3d114",
+    "subject": "fix(layout): 横屏手机外壳按真实高度取档，快捷键页工具区随列表滚走（BUG-5492）"
+   },
+   {
+    "sha": "2486a54adbbc81de9a6a301a27488be15ce83cc0",
+    "subject": "fix(feedback): preserve account ticket seen state across startup rebuilds and concurrent refreshes"
+   },
+   {
+    "sha": "b96887651783c27b0675cd483843be9827c28409",
+    "subject": "fix(collections): promote epub passthrough items to local uid on book arrival and deduplicate dual-key members"
+   },
+   {
+    "sha": "1d41428e3d9651e85bac76902bc1477c3de08957",
+    "subject": "fix(merge): #4455 迁移摘要改记进数据位置取证环（BUG-5490），删掉自建的 SharedPreferences 键与 data_root_move_log"
+   },
+   {
+    "sha": "eb83cc359591ade04fd89340a910bc507226221b",
+    "subject": "fix(storage): Android 书库迁到外部时拒绝只差大小写的文件，补迁移取证（BUG-5467）"
+   },
+   {
+    "sha": "2fa20c281718c753a7ee94de769111cdaac9bb0e",
+    "subject": "fix(srs): 辅助进程的复习写入经绑定 Service 转交主进程（BUG-5542）"
+   },
+   {
+    "sha": "5ece79b2ebb2a0f1a4067f0ac08329a1425e5d42",
+    "subject": "perf(srs): 笔记批量读改走内核 read note_views（读+物化合一、字段正文走字符串列）、读一趟内别名查询记忆、read logs 整批重放；登记 BUG-5572 第二轮前后基准"
+   },
+   {
+    "sha": "2aa7a62d915925f9f3acf3f80ff17070a69f98ed",
+    "subject": "perf(srs): read note_views 内核读+物化合一、read logs 整批按族重放、读一趟内别名查询记忆（BUG-5572，WIP）"
+   },
+   {
+    "sha": "2d8a6f86cad2a6fb28ff7a4bdfbb4aa0bc8c2357",
+    "subject": "docs(agent): 「能力缺口按机制补」推广为「按类解决」，覆盖 bug / CI 红 / 审查 / 反馈等所有方向"
+   },
+   {
+    "sha": "b058eb73ef6ca23af61547ba6e36bffdad5339df",
+    "subject": "docs(agent): 能力缺口（互联 / CLI 等）按机制补，不逐个补功能"
+   },
+   {
+    "sha": "8e334764ce5e750c7c010164d7032717227898ad",
+    "subject": "docs(agent): 只做根本解、禁止补丁式解决；根本解波及面大就上拍板台"
+   },
+   {
+    "sha": "13850fa93b90004f810ca8df60c0bb82ee56484c",
+    "subject": "chore(bugs): settle BUG number collisions on 8a2a65c95"
+   },
+   {
+    "sha": "8a2a65c953f84fa107a71c12ebc430a96a9a34ce",
+    "subject": "fix(merge): no_flutter_logs 守卫改用 package:test（pure_dart_test_import_guard 红）；登记 develop 既有的 import 大环 626>620（BUG-5581，本批未加剧）"
+   },
+   {
+    "sha": "b7528e06e3c030bbf11508c8fa71abe1fd43416b",
+    "subject": "fix(merge): 本批 PR 审查遗留——PDF 原件拷贝收成一处裸写（#4556 守卫）；捐赠预览缓存写入口在 await 前取（#4541）；read_lofty 嗅探不出才按扩展名重读、读不出退回扩展名推断（#4525，0 字节音频不升级成扫描错误）；日志测试改用 package:test 与插值（#4554）；词典取消夹具补齐装载文件（#4547）；dart format"
+   },
+   {
+    "sha": "54b3e6cdfa72792b65ea2acea4e34eea1157804b",
+    "subject": "Merge PR #4563"
+   },
+   {
+    "sha": "8a9506c00a7b8522ede6236573edb0b739c1a79a",
+    "subject": "Merge PR #4561"
+   },
+   {
+    "sha": "e713636b3ea0a181a5bb298bdeece76fd036212f",
+    "subject": "Merge PR #4564"
+   },
+   {
+    "sha": "e316d3bb07ecc9afc26873876571f146cdd51b56",
+    "subject": "Merge PR #4524"
+   },
+   {
+    "sha": "60e66e82b5da97acacdccf9c8f43947e14cc7abc",
+    "subject": "Merge PR #4525"
+   },
+   {
+    "sha": "f8dbc6a03c867bdb7bcd9b389342718d3f0186f0",
+    "subject": "Merge PR #4526"
+   },
+   {
+    "sha": "f0c9a231c16f0986d21311977f15abde03cd7a28",
+    "subject": "Merge PR #4527"
+   },
+   {
+    "sha": "30d558d80ac9836ecd59c7426321c84ef8c53fec",
+    "subject": "Merge PR #4528"
+   },
+   {
+    "sha": "c5675f895eaf5da3c221b94e378cc5ac5f144c45",
+    "subject": "Merge PR #4529"
+   },
+   {
+    "sha": "f317fc3cd8f596274c85c7b4ec51fa93656c1f80",
+    "subject": "Merge PR #4531"
+   },
+   {
+    "sha": "f1c3f18bc1bc3b2aa61771a8d42ed21cf0504c7f",
+    "subject": "Merge PR #4533"
+   },
+   {
+    "sha": "b6b2011188b7e7c279b85aa8ea5550bc118af881",
+    "subject": "Merge PR #4535"
+   },
+   {
+    "sha": "7c428b90b7d9905e8000c0d561a268a71ec0ce8b",
+    "subject": "Merge PR #4536"
+   },
+   {
+    "sha": "937e90348214349231f0fe155e136088b4f6e95c",
+    "subject": "Merge PR #4537"
+   },
+   {
+    "sha": "984405b02394e684169f96ad9de1f16fa9630949",
+    "subject": "Merge PR #4538"
+   },
+   {
+    "sha": "cb437c5e7dd96d62b72a74ba665954ded5527dca",
+    "subject": "Merge PR #4539"
+   },
+   {
+    "sha": "38145627d12eb9703e348473aa7f64c822396095",
+    "subject": "Merge PR #4540"
+   },
+   {
+    "sha": "4c1708243ebba0a666b8e3c3b2c767023dfd0f67",
+    "subject": "Merge PR #4541"
+   },
+   {
+    "sha": "51a838ddf07f98adad4d00dd2dea8f4f913e3a30",
+    "subject": "Merge PR #4542"
+   },
+   {
+    "sha": "66e424175abe56229da4039e498d804d79fc8ce9",
+    "subject": "Merge PR #4544"
+   },
+   {
+    "sha": "5f974a299e5b964e27d0f4f06d182bcc79b8c711",
+    "subject": "Merge PR #4545"
+   },
+   {
+    "sha": "c7420ce0d517743717a7f2914e881ef439be003a",
+    "subject": "Merge PR #4546"
+   },
+   {
+    "sha": "db4ebdfafb7703b422b4aa742208a6e57c281c1b",
+    "subject": "Merge PR #4547"
+   },
+   {
+    "sha": "96502d1d678d60618527f17d733af22de56ea35f",
+    "subject": "Merge PR #4550"
+   },
+   {
+    "sha": "b38b9ebbd718ddd9bd2a6b1a60d69e37c5401eb9",
+    "subject": "Merge PR #4551"
+   },
+   {
+    "sha": "64f6954057977248ae386c4bcaefbbfbee13bdaa",
+    "subject": "Merge PR #4554"
+   },
+   {
+    "sha": "1596edb9775b7667cf8dff6c957e7247f9c5426f",
+    "subject": "Merge PR #4555"
+   },
+   {
+    "sha": "baab946216fe7b50a7778534183de7884426871e",
+    "subject": "Merge PR #4556"
+   },
+   {
+    "sha": "944660aef56b4aacca4d6405d8dbe24c82c08a4f",
+    "subject": "Merge PR #4557"
+   },
+   {
+    "sha": "b6976f554113ea48c74e4fb0e90e9d16bbb3f966",
+    "subject": "Merge PR #4560"
+   },
+   {
+    "sha": "a009cde29a0adb1bbae4a85c1c9bbf663d19b4b3",
+    "subject": "Merge PR #4552"
+   },
+   {
+    "sha": "7af367e5acb019d918dd6eba4abbd1afb842246b",
+    "subject": "Merge PR #4562"
+   },
+   {
+    "sha": "e9563b679e759638e7e2e7b40dd4c9de6a738b6c",
+    "subject": "chore(readme): refresh development activity chart [skip ci]"
+   },
+   {
+    "sha": "8e2fbbf66d81a9e06fcd1cf303458256a3b70d5e",
+    "subject": "style: dart format i18n_sync_ops_test（#4523 合并留下的 Dart format 红）"
+   },
+   {
+    "sha": "00be49cda51ba5463282a8ba76d65bef33d64a24",
+    "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+   },
+   {
+    "sha": "6d1e2464929f9aceefca6fdf6387ef232f769a78",
+    "subject": "chore(bugs): settle BUG number collisions on 06de0be3b"
+   },
+   {
+    "sha": "06de0be3bc520671196aa8e12b13876e12977f27",
+    "subject": "fix(merge): 截屏识字回包期望补上 BUG-5494 下发的文本块字段；设置重置钮测试跟上 PR #4518 换的 restoreBackup 图标"
+   },
+   {
+    "sha": "c0725a6e2a1e325533d58afe9a36f744f67121e5",
+    "subject": "fix(merge): 库管家自动门补上 srt_books 戳、失败阶段按退避重开、设置开关经编排器解除停用（PR #4516 审查）；登记 BUG-5538/5539"
+   },
+   {
+    "sha": "dbd2f9c0aa967a200abf1eded0680762352d275a",
+    "subject": "fix(merge): rwkv_last 回填测试改走内核原始通道读写库（另开 sqlite3 连接在 Linux 上内核看不到改动）；ONNX 张量测试改用 asTypedListOutOfLine，ffi_typed_list_view 守卫转绿"
+   },
+   {
+    "sha": "f5cfbadab66db7ac758f506eca3b30883249f521",
+    "subject": "Merge PR #4523"
+   },
+   {
+    "sha": "7d9bd5773997a9007685274a39e7ba2d228c46d6",
+    "subject": "Merge PR #4520"
+   },
+   {
+    "sha": "9560bd31b9c65e534d982c69f1e19623650cad61",
+    "subject": "Merge PR #4516"
+   },
+   {
+    "sha": "2b3ab780de29970bbfe8b54cc6860ee73249b2d5",
+    "subject": "Merge PR #4518"
+   },
+   {
+    "sha": "32819e7f247ce35106192108ffc2e48ac2cfdcd1",
+    "subject": "Merge PR #4519"
+   },
+   {
+    "sha": "1af8eff4f14e4adb76c2194d58739f863ff8db97",
+    "subject": "Merge PR #4517"
+   },
+   {
+    "sha": "b3beaa39bab0820eb637c1959fa84527e8dfe89a",
+    "subject": "fix(merge): 集成验证三处红——BUG-5527/5528/5529 撞号改号为 5534/5535/5536；捐赠客户端测试改用 package:test；作品远程海报用例补回磁盘缓存清理定时器的 pump"
+   },
+   {
+    "sha": "ddfd1b4806b77dbb25d64f56aa21a211b192b3b2",
+    "subject": "test(settings): 覆盖登记补上 Windows 专属的「关闭时最小化到托盘」"
+   },
+   {
+    "sha": "cca15211e017d19babd9f8325bb85c32231ca0d1",
+    "subject": "chore(bugs): 合并后重建 BUGS.md 索引"
+   },
+   {
+    "sha": "aeff5b6ac4be6c2663a25db557a1018f566f9cad",
+    "subject": "fix(test): 封面取色在测试套件里不设加载超时，挂封面的组件测试不再残留 10 秒定时器"
+   },
+   {
+    "sha": "5bf89c01ed2da1978b0c3e12e74c21670ef287b8",
+    "subject": "Merge PR #4515"
+   },
+   {
+    "sha": "49e12272bae21bc1dc1795bf2c3956c6e87b9c10",
+    "subject": "Merge PR #4501"
+   },
+   {
+    "sha": "fd79a568ae1a3dd513dc8a3cb31507d76a47b675",
+    "subject": "Merge PR #4500"
+   },
+   {
+    "sha": "e29fe1f37740fff84b1b64e0f41238874afd6035",
+    "subject": "Merge PR #4502"
+   },
+   {
+    "sha": "493237622db39d5c60200cdefa98ab2db4a159d8",
+    "subject": "Merge PR #4498"
+   },
+   {
+    "sha": "826e117d5d50eb690b2f69a6d22ca0ca9627efcd",
+    "subject": "Merge PR #4506"
+   },
+   {
+    "sha": "9119f52f1bb20712494428e058ad70856b6e12c2",
+    "subject": "Merge PR #4507"
+   },
+   {
+    "sha": "053ab9266a86f8329140f6bbefce1eaae8679b53",
+    "subject": "Merge PR #4508"
+   },
+   {
+    "sha": "224117f76945600fefacd626b35bb957b148ca35",
+    "subject": "Merge PR #4503"
+   },
+   {
+    "sha": "87248179c8c89ae01e93d464fb478b28b1395775",
+    "subject": "Merge PR #4509"
+   },
+   {
+    "sha": "b448870736750aa4d723d41431fc62e009e10fce",
+    "subject": "Merge PR #4511"
+   },
+   {
+    "sha": "8cea3fb25b5ac9bdf4ab311528eedeff792c6706",
+    "subject": "Merge PR #4512"
+   },
+   {
+    "sha": "bea278811eeb01cf122928b7f59c298683f64ffe",
+    "subject": "Merge PR #4513"
+   },
+   {
+    "sha": "77256cb2748b8054ce2e34f26d19af448ef53de7",
+    "subject": "Merge PR #4514"
+   },
+   {
+    "sha": "da6b2f852121226606bdf3ee69ae5e9758724b03",
+    "subject": "Merge PR #4499"
+   },
+   {
+    "sha": "cdeb48c0e8e20d091e34ce0b16c3573ac7d29841",
+    "subject": "Merge PR #4505"
+   },
+   {
+    "sha": "4703f7a06bb5b923d8b06f794ec4efd50dbb64b9",
+    "subject": "chore(bugs): settle BUG number collisions on 2704c4089"
+   },
+   {
+    "sha": "2704c408960f91bd1baf43eb986d24b1566b0064",
+    "subject": "docs(srs): rwkv_last 文档注释归位、守卫测试名改成实际的 assert_rwkv_last_matches_replay；登记首次升级整层重建耗时待办 (BUG-5491)"
+   },
+   {
+    "sha": "ce2f4f57e721c3abb14dfc8486708a66042b78ab",
+    "subject": "fix(onnx): 张量走地址的判据改认真实宿主 OS；OrtValue.dispose 等在途读取拷完再释放、之后读取报错 (BUG-5508)"
+   },
+   {
+    "sha": "76f965db967bad6d50072bd8db6c5aead04896a4",
+    "subject": "fix(windows): ISCC 签名命令用 $q 引号（pwsh 7 转义内嵌引号致坏路径）+ 守卫；完整性日志被清空后游标归零 (BUG-5515/BUG-5484)"
+   },
+   {
+    "sha": "93412062436106b00a1709a0c8b100f05fac3298",
+    "subject": "Merge PR #4496"
+   },
+   {
+    "sha": "69e8bcb8f0d9488c6fbe8e67e6adab6ce8cb187b",
+    "subject": "Merge PR #4494"
+   },
+   {
+    "sha": "2f6170568475c903cc951d0bc880dc24c5863d1c",
+    "subject": "Merge PR #4482"
+   },
+   {
+    "sha": "d2e41cfcb1f6589be60c97225e0272451ecd82e0",
+    "subject": "Merge PR #4495"
+   },
+   {
+    "sha": "831c01f1c1309440ad883d13a0ac99188cc94ef2",
+    "subject": "Merge PR #4497"
+   },
+   {
+    "sha": "a85baae75d8e7c6a08b3557f9f52e54ca20cef6a",
+    "subject": "chore(bugs): settle BUG number collisions on cb5365ea4"
+   },
+   {
+    "sha": "cb5365ea4a8a1db4ffbc65191a798ce835a06cac",
+    "subject": "Merge PR #4492"
+   },
+   {
+    "sha": "8cbee54cc76ac6b6c2e6f6933a7067fbab11e9be",
+    "subject": "Merge PR #4484"
+   },
+   {
+    "sha": "6df6a84c9fbf654d8295648147b51c68dfd0fe27",
+    "subject": "Merge PR #4483"
+   },
+   {
+    "sha": "82bf42bce7e99ff4f735cfa0ad15e8e8ff653345",
+    "subject": "Merge PR #4493"
+   },
+   {
+    "sha": "314fd53647714b3d3bb3e77e8ce62667dfc7edc0",
+    "subject": "Merge PR #4491"
+   },
+   {
+    "sha": "189e85d3e56cd9439e813acb50eb4de6b4156e8d",
+    "subject": "Merge PR #4490"
+   },
+   {
+    "sha": "8e94f1b4d0d3783fb7b5301d7f038aa7b6ba5d53",
+    "subject": "Merge PR #4489"
+   },
+   {
+    "sha": "49745fab91312a6d24910e52a0d5811ea81d8531",
+    "subject": "Merge PR #4488"
+   },
+   {
+    "sha": "f581be9b5d60c225378375f77a2623e1e8fd6dc0",
+    "subject": "Merge PR #4487"
+   },
+   {
+    "sha": "c68e0b4f991da72e098999f1fdcc6d5fe958e8e0",
+    "subject": "Merge PR #4486"
+   },
+   {
+    "sha": "792668558a813d93f6111b97cb08f6c6fcd7918f",
+    "subject": "fix(collections): 合 #4456 与 develop 批量收养的语义冲突——收养请求带上整理移出键，单条 / 批量 / 用户意图走同一份规则"
+   },
+   {
+    "sha": "855aa2dad2399f518acabf0f93fb043ea81ec49e",
+    "subject": "Merge remote-tracking branch 'origin/merge-fix/4456' into claude/merge-review-bug-feedback-264c52"
+   },
+   {
+    "sha": "1a201d43befbffda983cb62b0168a53301a4652c",
+    "subject": "Merge remote-tracking branch 'origin/merge-fix/4481' into claude/merge-review-bug-feedback-264c52"
+   },
+   {
+    "sha": "7309669dcc12165b26fb79db9a5cfc2bfef4e90b",
+    "subject": "Merge remote-tracking branch 'origin/claude/merge-leftovers-tray' into claude/merge-review-bug-feedback-264c52"
+   },
+   {
+    "sha": "b60583c9f14a3f7f6f099a52b6ed123d6724be66",
+    "subject": "fix(storage): 书库哨兵记录 token 非字符串时重新布防，不再永久停在 error（#4480 审查跟进）"
+   },
+   {
+    "sha": "54ff07f18e963e94d197814613019520692e9b0b",
+    "subject": "fix(srs): 字段 AI 样本里块级开始标签也算换行，div/li 不再粘连（#4477 审查跟进）"
+   },
+   {
+    "sha": "154d55f47741ae8109f976e15fcd1e8e2154a29e",
+    "subject": "Merge remote-tracking branch 'pr/4477' into claude/merge-review-bug-feedback-264c52"
+   },
+   {
+    "sha": "d4a0d98f58a0b174666e29b76b1cb1b1dd5bca37",
+    "subject": "Merge remote-tracking branch 'pr/4476' into claude/merge-review-bug-feedback-264c52"
+   },
+   {
+    "sha": "521c2c2f46d0cd3309c07cb965ec37e8d5ae47b2",
+    "subject": "Merge remote-tracking branch 'pr/4480' into claude/merge-review-bug-feedback-264c52"
+   },
+   {
+    "sha": "083b530f02a218faa907cbee243b672d8592ae21",
+    "subject": "Merge remote-tracking branch 'pr/4469' into claude/merge-review-bug-feedback-264c52"
+   },
+   {
+    "sha": "a8f7580537950bd31a1b3988fff47eb3b6791aef",
+    "subject": "Merge remote-tracking branch 'pr/4471' into claude/merge-review-bug-feedback-264c52"
+   },
+   {
+    "sha": "bbf3048ffa788689b67b74ba9e82183176640690",
+    "subject": "Merge remote-tracking branch 'origin/develop' into claude/review-merge-93d9b1"
+   },
+   {
+    "sha": "b580825235207a32ea34b078c8cacb0acbce216e",
+    "subject": "chore(bugs): settle BUG number collisions on review-merge batch (#4452 的 5462/5463 → 5489/5490)"
+   },
+   {
+    "sha": "8ae37501b0e66478fc0453a821d4264262e14a5e",
+    "subject": "Merge remote-tracking branch 'origin/merge-fix/4452' into claude/review-merge-93d9b1"
+   },
+   {
+    "sha": "2ee6f4b5bcf0ad44431bf4abae9bf58ac9a4ffc5",
+    "subject": "Merge remote-tracking branch 'origin/merge-fix/4453' into claude/review-merge-93d9b1"
+   },
+   {
+    "sha": "13aba8dbcab8e19c81d94ab3cdba16b51b289de3",
+    "subject": "Merge remote-tracking branch 'origin/merge-fix/4457' into claude/review-merge-93d9b1"
+   },
+   {
+    "sha": "f7f639c558c4ea129a6388fe52d6148103a95b85",
+    "subject": "Merge remote-tracking branch 'origin/pr/srs-deck-list-collapsing-title' into claude/review-merge-93d9b1"
+   },
+   {
+    "sha": "bdf68120ae5366b37ed489fb327539949fb6671f",
+    "subject": "Merge origin/merge-fix/4472 (#4472) + 修与 #4473 托盘的语义冲突"
+   },
+   {
+    "sha": "529eea1089eaa0febd013e55fffdb6677a2d188f",
+    "subject": "Merge remote-tracking branch 'origin/merge-fix/4473' into claude/review-merge-93d9b1"
+   },
+   {
+    "sha": "41373a572de7523ac0c2c22235b901e45214656c",
+    "subject": "Merge remote-tracking branch 'origin/claude/fushi-sync-data-inconsistency-29c34c' into claude/review-merge-93d9b1"
+   },
+   {
+    "sha": "1709ff1f14e223fd068fee9b281a11300bba9349",
+    "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+   },
+   {
+    "sha": "b876b0196f238627203c3da06d4a59ef3a74ee6e",
+    "subject": "chore(bugs): settle BUG number collisions on 34ae43883"
+   },
+   {
+    "sha": "34ae43883e0a27f2676b7a49555df6a6f6500279",
+    "subject": "style: dart format 两份 gal 守卫测试"
+   },
+   {
+    "sha": "2ea109367adce70624d5d19f7842a13b82ff0710",
+    "subject": "test(video): 远端下载登记封面用真能解码的 1x1 PNG（远端卡片会真解码，假 JPEG 在真实 zone 解码完成时抛 Invalid image data）"
+   },
+   {
+    "sha": "4db2a66b3ab019cc86c879b9e2a6bd681d01b3a9",
+    "subject": "test(srs): Apple 窄窗笔记编辑器保存恒外露、预览从「⋯」打开（顶栏只放得下一颗动作 + ⋯）"
+   },
+   {
+    "sha": "105404c782e0363fb9094e84373c72629f4ce184",
+    "subject": "test(web-video): 档位当前档打勾断言跟上 FushiIcons.filled(success)（面板图标改走语义名）"
+   },
+   {
+    "sha": "3ddfda76d38130586353db302bc31adca4762d91",
+    "subject": "test(gal): BUG-1908 回程守卫锚点跟到 gal_hook_mining_result.dart（拆环后 GalHookMineResult 下沉该叶子文件）"
+   },
+   {
+    "sha": "abc5f7f4604431b4de5e23a3474924992bd81d52",
+    "subject": "Merge PR #redfix-sync-env"
+   },
+   {
+    "sha": "96d881f7ae5af53ad48eb27255247131fe6fe6cd",
+    "subject": "Merge PR #redfix-source-guards"
+   },
+   {
+    "sha": "54c17f0b2d0aa410b5d62c3280146758d3248543",
+    "subject": "Merge PR #redfix-gal-texthooker"
+   },
+   {
+    "sha": "9d777e6135145e8e0d08cae8aea0de209692752d",
+    "subject": "Merge PR #redfix-apple-ui"
+   },
+   {
+    "sha": "69d87a408e61353e12639410634f8de673007ff2",
+    "subject": "Merge PR #4446"
+   },
+   {
+    "sha": "19c7ca57d43fb48e89b3366d4b471b7bb6e92b79",
+    "subject": "Merge PR #4421"
+   },
+   {
+    "sha": "e21c91cfeeac7ea5f710ad18054f1af2eb5e7ef1",
+    "subject": "Merge PR #4420"
+   },
+   {
+    "sha": "21654629ddf372557d8e5b3e08437b21290e33b4",
+    "subject": "Merge PR #4430"
+   },
+   {
+    "sha": "8d458bff5f589f0beabe80c8f4e2f2a06c775be7",
+    "subject": "fix(organize): undo of a merge restores the winner's work-graph links (BUG-5457)"
+   },
+   {
+    "sha": "112a9b2e899c4981a657826cba5763ed4c702f16",
+    "subject": "Merge PR #4427"
+   },
+   {
+    "sha": "9b9b29016e5e8fcc594f96668752583fa63f1633",
+    "subject": "Merge PR #4429"
+   },
+   {
+    "sha": "65c97bf88269dfdcb1820dbfbfa94782eaa3e9d2",
+    "subject": "Merge PR #4436"
+   },
+   {
+    "sha": "0933c84f3681c4002a984d1ec823aa5d64206c69",
+    "subject": "Merge PR #4435"
+   },
+   {
+    "sha": "15715327b12795416f5f4f46d6a8dc765ebef66d",
+    "subject": "Merge PR #4433"
+   },
+   {
+    "sha": "798a180e4c2b1b281a20b44139f6d54d7421c5a2",
+    "subject": "Merge PR #4425"
+   },
+   {
+    "sha": "b1152820657862b61b6cb3be97fe932f82ce6221",
+    "subject": "Merge PR #4444-4445"
+   },
+   {
+    "sha": "155b1637c76867d251d574fb7568dd5798b8d0ef",
+    "subject": "Merge PR #4327"
+   },
+   {
+    "sha": "2fb31fce95eef55251f567e121cc4fc1bf72f966",
+    "subject": "Merge PR #4329"
+   },
+   {
+    "sha": "a90e105ff0c58d98d34fda482149441faa5a8723",
+    "subject": "Merge PR #4330"
+   },
+   {
+    "sha": "f5e384e8b689d6bc2a2d84d10ebc97ebc22453d9",
+    "subject": "Merge PR #4326"
+   },
+   {
+    "sha": "191a336b823d925b6a1996f7331a0674b5ff2f28",
+    "subject": "Merge PR #4428"
+   },
+   {
+    "sha": "d810e2c846a31b42d31f8168bacb62d273ae4a49",
+    "subject": "Merge PR #4419"
+   },
+   {
+    "sha": "5952f227ae14b158b58653f5069367ab4c526e96",
+    "subject": "Merge PR #4417"
+   },
+   {
+    "sha": "3266ab886ead76e1b66a1c85fe386d5430dceb8e",
+    "subject": "Merge PR #4426"
+   },
+   {
+    "sha": "8acc2ea950eaf7bbcd049afad2a8d62cd922b313",
+    "subject": "Merge PR #4422"
+   },
+   {
+    "sha": "a48a2230b2c6079cf690fea378e538888a43e7ac",
+    "subject": "Merge PR #4368"
+   },
+   {
+    "sha": "533377891da890155b47c2644a868757a4b45030",
+    "subject": "Merge PR #4443"
+   },
+   {
+    "sha": "398d8d0bebebe6ca916941a53574939be661d011",
+    "subject": "Merge PR #4442"
+   },
+   {
+    "sha": "e2fdc7eb22564ba2f9215e99898484991108b77a",
+    "subject": "Merge PR #4431 (含 #4440)"
+   },
+   {
+    "sha": "c5db09bd8d3c518a5fcf32cb4a23db72e9b31631",
+    "subject": "chore(bugs): settle BUG number collisions on a46839d71"
+   },
+   {
+    "sha": "a46839d71b5c659860dad756f9c79b386a956fa2",
+    "subject": "Merge PR #4432"
+   },
+   {
+    "sha": "5182a3f005ef2490d29787953aea9aa2c4628890",
+    "subject": "Merge PR #4438"
+   },
+   {
+    "sha": "d8125d57b6386261654d95dd3fe5b9bbffd9d279",
+    "subject": "Merge PR #4439"
+   },
+   {
+    "sha": "b367ce6899292e04a4f065125840f4f4aee69f27",
+    "subject": "Merge PR #4437"
+   },
+   {
+    "sha": "4299e148e69ca4865e5b301fc6123920e77006fc",
+    "subject": "chore(readme): refresh development activity chart [skip ci]"
+   },
+   {
+    "sha": "aba13f1799f3428f82390d4b62226084d00aa807",
+    "subject": "docs(release): 3.4.0 修复条目只和 3.3.0 正式版比：删掉调试版期间引入又修掉的（Windows 输入失灵、Android 书库位置丢失），ANR / 闪退写明场景，去掉含调试版修复的「600 多项」计数"
+   },
+   {
+    "sha": "b5f71537795c4eda32d839b4b9d3d101e6d5d660",
+    "subject": "docs(release): 3.4.0 公告精简：各节只留主要功能，修复只留用户最可能碰到的，注意事项去掉没变化的说明"
+   },
+   {
+    "sha": "34e621c775a4485081c678e98514879bc2287c7b",
+    "subject": "chore(readme): refresh star history chart (TODO-1294) [skip ci]"
+   },
+   {
+    "sha": "eb6196154301f02ba158dca9179a5fb5675fe119",
+    "subject": "docs(release): 3.4.0 公告补 #4416（书库布局记录丢失后整库「文件丢失」自愈）"
+   },
+   {
+    "sha": "d67d663ae71e134f779aa912ed705e3deb2410c3",
+    "subject": "Merge PR #4415: server-release auto 计划加构建下限，旧 app release 不当候选"
+   },
+   {
+    "sha": "d06815a7dfe5e04197cc3c16fc23f1b701cf0df4",
+    "subject": "Merge PR #4416: Android 书库对账探所有内部布局，布局 / 容器名锚进锚点文件（BUG-5450）"
+   },
+   {
+    "sha": "2be7027e773132e28ae426dde01ab60aaa062aad",
+    "subject": "fix(licenses): 重生成原生许可清单指纹，跟上 c0f1f03d14 给 fushi_fsrs 的 rusqlite 加 hooks 特性（native_license_registry 守卫红）"
+   },
+   {
+    "sha": "4f21942be4a461312fbcf5d6654facdca2b2a943",
+    "subject": "docs(release): 3.4.0 公告：生成字幕措辞跟上 #4400，修复条目放在「另有 600 多项」之前"
+   },
+   {
+    "sha": "6f57bfa86540868669490405e4ebb1b7fc1231f1",
+    "subject": "docs(release): 3.4.0 公告补 #4382 #4405 #4400；test(video): 扫描回调守卫跟上 8d125e4ecd 的变量名 scanned"
+   },
+   {
+    "sha": "44583f19cf5365c494c116cdd0308b3cf2666646",
+    "subject": "Merge origin/develop into claude/notes-340-batch3"
+   },
+   {
+    "sha": "5ed5f1109912a6278cee368e9cb37c933f93059f",
+    "subject": "docs(release): 3.4.0 公告补本轮 30 个合入项与两条注意事项（Apple 玻璃质量重选、自动对时歌词旧版不可读）"
+   },
+   {
+    "sha": "0c3cc1ea736260806467974824ca2709f1e3682c",
+    "subject": "test(video): 遥控入口测试跟上页头统一收纳（宽度够时「⋯」项平铺）；下载登记测试在显示过落盘封面的用例里收尾读盘句柄（Windows 下一条删同名封面不再被占用）"
+   },
+   {
+    "sha": "072d0201b87e870dc35d4144ef6edd5772c349a1",
+    "subject": "chore(bugs): settle 撞号并重建索引（合并 #4374…#4389 #4376 这一批）"
+   },
+   {
+    "sha": "4a54969d84d151b69a02f0737f3f8639815d6110",
+    "subject": "fix(test-red/video): 视频库页封面回填在测试套件里默认不起，挂载视频库页的测试不再在 tearDown 关库时挂死；视频页 dispose 先停帧探针（BUG-5422 收尾）"
+   },
+   {
+    "sha": "0ce5e4fbb44999565aab652c0425b863c78e5fbc",
+    "subject": "fix(video): 换集取目标书后的 mounted 判据改查 context.mounted，删网页档快捷键测试里的多余 import（合并后 analyze）"
+   },
+   {
+    "sha": "8075309134e0747d860cb993aa354dff7e92628f",
+    "subject": "Merge #4376 (pr/cupertino-ios27-topbar) into develop"
+   },
+   {
+    "sha": "ff7d7e4b3d3c3fd2cf3d4f6667acfb9b0348b9da",
+    "subject": "Merge #4389 (claude/dec-lyrics-align) into develop"
+   },
+   {
+    "sha": "7472e8b216b573698784124e1360c63a0e47aa0d",
+    "subject": "Merge #4404 (claude/fb-web-screenshot-key) into develop"
+   },
+   {
+    "sha": "f183b48ed61e5ec069a02a9450707d4ab0f5069e",
+    "subject": "Merge #4395 (claude/docker-image-server-9f8c6b) into develop"
+   },
+   {
+    "sha": "5d732d09e351b636d35991595a4b376ac0cb52a2",
+    "subject": "Merge #4403 (pr/hanabi-gpu) into develop"
+   },
+   {
+    "sha": "6f95ba62375a39ba90326a0679e4e65efcb52950",
+    "subject": "Merge #4396 (pr/backdrop-frost) into develop"
+   },
+   {
+    "sha": "2850ddb26dae0db701adb00a02b57d6943e27f8c",
+    "subject": "Merge #4380 (pr/lumiere-crisp-atlas) into develop"
+   },
+   {
+    "sha": "9a55eebfeeeed7fe9aaa2e740d3285658bbd8fd6",
+    "subject": "Merge #4393 (claude/fb-android-native-callback-port) into develop"
+   },
+   {
+    "sha": "75957f1de9ebde78a530dbb527265702fb2e3afa",
+    "subject": "Merge #4384 (claude/dec-gal-overlay-mine-fail) into develop"
+   },
+   {
+    "sha": "a89cbdc3626dca9ffbe28754ecb90aa2f33339ec",
+    "subject": "Merge #4402 (claude/fb-browser-fullscreen-caption) into develop"
+   },
+   {
+    "sha": "e9252af8a60c5709ac1a1d95c7c0b1782869d0f6",
+    "subject": "Merge #4411 (claude/fb-lyrics-illust-rclick) into develop"
+   },
+   {
+    "sha": "0b41d1f7e1c4325506a449b762866f0c58836880",
+    "subject": "Merge #4406 (claude/fb-web-subtitle-gen) into develop"
+   },
+   {
+    "sha": "8f6e4b40fa05facadebb36f338bfc72eaf46a0e0",
+    "subject": "Merge #4401 (claude/dec-yt-playlist-episodes) into develop"
+   },
+   {
+    "sha": "0cae944ed3c97e3636a2c32f4f078b870366273e",
+    "subject": "Merge #4399 (claude/fb-seamless-anchor-skip) into develop"
+   },
+   {
+    "sha": "c61db59512fd23ec15e217e589989a243149a4ce",
+    "subject": "Merge #4394 (claude/fb-yt-chat-probe) into develop"
+   },
+   {
+    "sha": "f42b464e79f1edea6d1d2fabb268798136c68cd1",
+    "subject": "Merge #4392 (claude/fb-media-server-nested-root) into develop"
+   },
+   {
+    "sha": "d51f55bab4ab18e6857eebe7ee1fef490a49d6e1",
+    "subject": "Merge #4391 (claude/fb-dict-masthead) into develop"
+   },
+   {
+    "sha": "4ba4ec330e8b5cadbcb038bd9d0c6701aeaaf1f3",
+    "subject": "Merge #4390 (claude/dec-fav-jumpback) into develop"
+   },
+   {
+    "sha": "01d62cd5a2d4ac89d6010c9de77f504da021acaf",
+    "subject": "Merge #4388 (claude/fb-deck-settings-masthead) into develop"
+   },
+   {
+    "sha": "eece90e3e42f9340703b6f94a33660084345a924",
+    "subject": "Merge #4386 (claude/fb-lyrics-undecodable-illust) into develop"
+   },
+   {
+    "sha": "0ae26dab65d04953e20c5c426c9564ce28117bbb",
+    "subject": "Merge #4383 (claude/dec-epub-source-relocate) into develop"
+   },
+   {
+    "sha": "718fca57f42a811d87f18480ad176bc12f72cf2c",
+    "subject": "Merge #4385 (claude/dec-review-bg-split) into develop"
+   },
+   {
+    "sha": "28b586cc59403f6a648ea5c395a8ca3e2f59c2f4",
+    "subject": "Merge #4379 (claude/dec-library-anchor-db-witness) into develop"
+   },
+   {
+    "sha": "9a2a3bc8677f03b183d6b3597d6b8b857b8d1d5d",
+    "subject": "Merge #4378 (claude/dec-book-scrape-query-unify) into develop"
+   },
+   {
+    "sha": "95ddf801f55d036100dc031d2cf7d8188f49e77a",
+    "subject": "Merge #4381 (claude/dec-lyrics-galcard) into develop"
+   },
+   {
+    "sha": "c863c64a940f3109f600778f94d87964d8d6e404",
+    "subject": "Merge #4377 (claude/dec-srs-cancel) into develop"
+   },
+   {
+    "sha": "2901434c1c1f29c6ffbf3158d8c70bfc30484685",
+    "subject": "Merge #4369 (claude/image-name-selector-issues-c7f1c9) into develop"
+   },
+   {
+    "sha": "109d56bff2072867e43d8c5dfb3279d9c062cc3f",
+    "subject": "Merge #4367 (claude/fushi-shutdown-issue-d922e7) into develop"
+   },
+   {
+    "sha": "ff16c334da9625004e0cf2ea78ac9f2aae3f60db",
+    "subject": "Merge #4371 (claude/bangumi-search-author) into develop"
+   },
+   {
+    "sha": "0193147abde9cf7d3e14a7de3dd7e91f98d0df85",
+    "subject": "Merge #4374 (claude/jolly-haibt-9ea0b2) into develop"
+   },
+   {
+    "sha": "073033d43c75b31fb022d3d5882ee498af9d8a87",
+    "subject": "Merge #4408 (claude/main-dev-branch-roles-3228aa) into develop"
+   },
+   {
+    "sha": "2f7a39313315812c5780de138ddcef295a9bef54",
+    "subject": "chore(bugs): reindex after merging #4373 #4375"
+   },
+   {
+    "sha": "d3c030cd418777a7d1db89939629c1f8b4861021",
+    "subject": "Merge #4375 (claude/fix-srs-close-anr) into develop"
+   },
+   {
+    "sha": "b0e0a8364b6969d67df4fcf3964ccca40d065445",
+    "subject": "Merge #4373 (claude/fix-srs4-migration-failed) into develop"
+   },
+   {
+    "sha": "43322ec35d7ccb75434980460cfa9582dcdf89b0",
+    "subject": "chore(bugs): settle 撞号并重建索引（合并 #4364 #4362 #4356 #4365 #4358 #4349 #4352 #4350 #4351 #4345 #4355 #4354 #4370 #4372）"
+   },
+   {
+    "sha": "88f505b2aa26ffad9078c20152ee48157b61e089",
+    "subject": "Merge #4372 (claude/fix-backup-merge-fk-remap) into develop"
+   },
+   {
+    "sha": "03b1f265be94cc41b56f4d942f8a8f9399500c5b",
+    "subject": "Merge #4370 (claude/srs-deck-row-tap-review) into develop"
+   },
+   {
+    "sha": "222ea9a6d1d6baec5e4588dd979a2a35d3edd1fd",
+    "subject": "Merge #4355-4354 (claude/integrate-favorites-samutw) into develop"
+   }
+  ],
+  "truncated": true,
+  "platforms": {
+   "android": {
+    "state": "building",
+    "url": "https://github.com/hcrgm/Fushi/actions/runs/46277809059"
+   },
+   "windows": {
+    "state": "building",
+    "url": "https://github.com/hcrgm/Fushi/actions/runs/46277809019"
+   },
+   "macos": {
+    "state": "building",
+    "url": "https://github.com/hcrgm/Fushi/actions/runs/46277809019"
+   },
+   "ios": {
+    "state": "building",
+    "url": "https://github.com/hcrgm/Fushi/actions/runs/46277809019"
+   }
+  }
+ },
+ "prs": {
+  "786": {
+   "number": 786,
+   "title": "#786",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "787": {
+   "number": 787,
+   "title": "#787",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "788": {
+   "number": 788,
+   "title": "#788",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "789": {
+   "number": 789,
+   "title": "#789",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "790": {
+   "number": 790,
+   "title": "#790",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "791": {
+   "number": 791,
+   "title": "#791",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "792": {
+   "number": 792,
+   "title": "#792",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "793": {
+   "number": 793,
+   "title": "#793",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "794": {
+   "number": 794,
+   "title": "#794",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "795": {
+   "number": 795,
+   "title": "#795",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "807": {
+   "number": 807,
+   "title": "#807",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "808": {
+   "number": 808,
+   "title": "#808",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "809": {
+   "number": 809,
+   "title": "#809",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "810": {
+   "number": 810,
+   "title": "#810",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "811": {
+   "number": 811,
+   "title": "#811",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "812": {
+   "number": 812,
+   "title": "#812",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "814": {
+   "number": 814,
+   "title": "#814",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "815": {
+   "number": 815,
+   "title": "#815",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "816": {
+   "number": 816,
+   "title": "#816",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "817": {
+   "number": 817,
+   "title": "#817",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "818": {
+   "number": 818,
+   "title": "#818",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "819": {
+   "number": 819,
+   "title": "#819",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "822": {
+   "number": 822,
+   "title": "#822",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "830": {
+   "number": 830,
+   "title": "#830",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "831": {
+   "number": 831,
+   "title": "#831",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "832": {
+   "number": 832,
+   "title": "#832",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "833": {
+   "number": 833,
+   "title": "#833",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "834": {
+   "number": 834,
+   "title": "#834",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "835": {
+   "number": 835,
+   "title": "#835",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "836": {
+   "number": 836,
+   "title": "#836",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "837": {
+   "number": 837,
+   "title": "#837",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "838": {
+   "number": 838,
+   "title": "#838",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "839": {
+   "number": 839,
+   "title": "#839",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "840": {
+   "number": 840,
+   "title": "#840",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "841": {
+   "number": 841,
+   "title": "#841",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "842": {
+   "number": 842,
+   "title": "#842",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "843": {
+   "number": 843,
+   "title": "#843",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "844": {
+   "number": 844,
+   "title": "#844",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "845": {
+   "number": 845,
+   "title": "#845",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "846": {
+   "number": 846,
+   "title": "#846",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "847": {
+   "number": 847,
+   "title": "#847",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "848": {
+   "number": 848,
+   "title": "#848",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1013": {
+   "number": 1013,
+   "title": "#1013",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1015": {
+   "number": 1015,
+   "title": "#1015",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1856": {
+   "number": 1856,
+   "title": "#1856",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1857": {
+   "number": 1857,
+   "title": "#1857",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1858": {
+   "number": 1858,
+   "title": "#1858",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1861": {
+   "number": 1861,
+   "title": "#1861",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1862": {
+   "number": 1862,
+   "title": "#1862",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1863": {
+   "number": 1863,
+   "title": "#1863",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1864": {
+   "number": 1864,
+   "title": "#1864",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1865": {
+   "number": 1865,
+   "title": "#1865",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1866": {
+   "number": 1866,
+   "title": "#1866",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1867": {
+   "number": 1867,
+   "title": "#1867",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1868": {
+   "number": 1868,
+   "title": "#1868",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1869": {
+   "number": 1869,
+   "title": "#1869",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1870": {
+   "number": 1870,
+   "title": "#1870",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1871": {
+   "number": 1871,
+   "title": "#1871",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1872": {
+   "number": 1872,
+   "title": "#1872",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1873": {
+   "number": 1873,
+   "title": "#1873",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1874": {
+   "number": 1874,
+   "title": "#1874",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1875": {
+   "number": 1875,
+   "title": "#1875",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1876": {
+   "number": 1876,
+   "title": "#1876",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1877": {
+   "number": 1877,
+   "title": "#1877",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1878": {
+   "number": 1878,
+   "title": "#1878",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "1879": {
+   "number": 1879,
+   "title": "#1879",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2304": {
+   "number": 2304,
+   "title": "#2304",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2312": {
+   "number": 2312,
+   "title": "#2312",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2326": {
+   "number": 2326,
+   "title": "#2326",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2336": {
+   "number": 2336,
+   "title": "#2336",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2342": {
+   "number": 2342,
+   "title": "#2342",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2345": {
+   "number": 2345,
+   "title": "#2345",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2346": {
+   "number": 2346,
+   "title": "#2346",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2355": {
+   "number": 2355,
+   "title": "#2355",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2356": {
+   "number": 2356,
+   "title": "#2356",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2357": {
+   "number": 2357,
+   "title": "#2357",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2358": {
+   "number": 2358,
+   "title": "#2358",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2359": {
+   "number": 2359,
+   "title": "#2359",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2360": {
+   "number": 2360,
+   "title": "#2360",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2361": {
+   "number": 2361,
+   "title": "#2361",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2362": {
+   "number": 2362,
+   "title": "#2362",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2363": {
+   "number": 2363,
+   "title": "#2363",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2364": {
+   "number": 2364,
+   "title": "#2364",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2365": {
+   "number": 2365,
+   "title": "#2365",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2366": {
+   "number": 2366,
+   "title": "#2366",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2367": {
+   "number": 2367,
+   "title": "#2367",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2368": {
+   "number": 2368,
+   "title": "#2368",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2369": {
+   "number": 2369,
+   "title": "#2369",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2370": {
+   "number": 2370,
+   "title": "#2370",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2371": {
+   "number": 2371,
+   "title": "#2371",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2372": {
+   "number": 2372,
+   "title": "#2372",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2373": {
+   "number": 2373,
+   "title": "#2373",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2374": {
+   "number": 2374,
+   "title": "#2374",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2375": {
+   "number": 2375,
+   "title": "#2375",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2376": {
+   "number": 2376,
+   "title": "#2376",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2377": {
+   "number": 2377,
+   "title": "#2377",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2378": {
+   "number": 2378,
+   "title": "#2378",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2379": {
+   "number": 2379,
+   "title": "#2379",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2437": {
+   "number": 2437,
+   "title": "#2437",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2450": {
+   "number": 2450,
+   "title": "#2450",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2466": {
+   "number": 2466,
+   "title": "#2466",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2540": {
+   "number": 2540,
+   "title": "#2540",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2547": {
+   "number": 2547,
+   "title": "#2547",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2550": {
+   "number": 2550,
+   "title": "#2550",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2552": {
+   "number": 2552,
+   "title": "#2552",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2553": {
+   "number": 2553,
+   "title": "#2553",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2559": {
+   "number": 2559,
+   "title": "#2559",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2560": {
+   "number": 2560,
+   "title": "#2560",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2561": {
+   "number": 2561,
+   "title": "#2561",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2562": {
+   "number": 2562,
+   "title": "#2562",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2563": {
+   "number": 2563,
+   "title": "#2563",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "2564": {
+   "number": 2564,
+   "title": "#2564",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "4534": {
+   "number": 4534,
+   "title": "#4534",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "4602": {
+   "number": 4602,
+   "title": "#4602",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "4610": {
+   "number": 4610,
+   "title": "#4610",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  },
+  "4612": {
+   "number": 4612,
+   "title": "#4612",
+   "author": "",
+   "mergedAt": null,
+   "additions": 0,
+   "deletions": 0,
+   "labels": []
+  }
+ }
+}
