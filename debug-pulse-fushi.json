@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T15:22:31Z",
+ "generatedAt": "2026-11-29T16:01:46Z",
  "repo": "hcrgm/Fushi",
  "develop": {
   "sha": "7f784b6536e0a100b5598100fddc3323d4da1104",
@@ -3352,7 +3352,7 @@
   "truncated": true,
   "platforms": {
    "android": {
-    "state": "building",
+    "state": "failed",
     "url": "https://github.com/hcrgm/Fushi/actions/runs/46277809059"
    },
    "windows": {
